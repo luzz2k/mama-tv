@@ -424,10 +424,11 @@ def saubere_meldung(q: dict) -> tuple[str, str]:
     # Tagesberichte der Polizei: "Pressemitteilung ... (ots) - ++ Unfall A ++ Einbruch B ++ ..."
     if titel.lower().startswith("pressemitteilung") and "++" in text:
         punkte = [p.strip(" .-") for p in text.split("++")]
-        punkte = [p for p in punkte if p and "(ots)" not in p]
+        punkte = [p for p in punkte if len(p) > 5 and "(ots)" not in p]
         if punkte:
             titel = "Polizeibericht: " + punkte[0]
             text = ("Außerdem: " + ", ".join(punkte[1:6]) + ".") if len(punkte) > 1 else ""
+    text = re.sub(r"^[^()]{0,60}\(ots\)\s*-\s*", "", text)  # "Papenburg (ots) - " am Anfang
     if q["quelle"] and text.endswith(q["quelle"]):
         text = text[: -len(q["quelle"])].strip()
     nur = lambda s: re.sub(r"\W+", "", s.lower())  # noqa: E731
