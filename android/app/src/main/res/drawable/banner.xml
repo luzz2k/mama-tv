@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kachel auf dem Android-TV-Startbildschirm (320 x 180) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+    <path android:fillColor="#0D3B66" android:pathData="M0,0h320v180h-320z" />
+    <!-- Fernseher -->
+    <path android:fillColor="#FFD54F" android:pathData="M90,40h140a10,10 0,0 1,10 10v70a10,10 0,0 1,-10 10h-140a10,10 0,0 1,-10 -10v-70a10,10 0,0 1,10 -10z" />
+    <path android:fillColor="#0D3B66" android:pathData="M96,50h128v64h-128z" />
+    <path android:fillColor="#FFD54F" android:pathData="M140,136h40v8h-40z" />
+    <path android:fillColor="#FFD54F" android:pathData="M120,144h80v6h-80z" />
+    <!-- Herz -->
+    <path android:fillColor="#FF6F61" android:pathData="M160,104c-14,-10 -24,-18 -24,-28c0,-7 5,-12 12,-12c5,0 9,3 12,7c3,-4 7,-7 12,-7c7,0 12,5 12,12c0,10 -10,18 -24,28z" />
+</vector>

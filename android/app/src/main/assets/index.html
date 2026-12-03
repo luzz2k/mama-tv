@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mein Fernseher</title>
+  <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+
+  <!-- 1. Startseite -->
+  <section id="start" class="ansicht">
+    <header class="kopf">
+      <div>
+        <div id="gruss" class="gruss">Guten Tag</div>
+        <div id="datum" class="datum"></div>
+      </div>
+      <div id="uhr" class="uhr"></div>
+    </header>
+
+    <div class="kacheln">
+      <div class="kachel fokus" data-aktion="sender" style="--farbe:#1565c0">
+        <div class="symbol">📺</div>
+        <div class="name">Fernsehen</div>
+      </div>
+      <div class="kachel fokus" data-aktion="mediathek" style="--farbe:#6a1b9a">
+        <div class="symbol">🎬</div>
+        <div class="name">Mediathek</div>
+      </div>
+      <div class="kachel fokus" data-aktion="info" style="--farbe:#2e7d32">
+        <div class="symbol">📰</div>
+        <div class="name" id="info-kachel-name">Neues aus der Gegend</div>
+      </div>
+    </div>
+
+    <div id="neueste" class="neueste" hidden></div>
+  </section>
+
+  <!-- 2. Senderliste -->
+  <section id="sender" class="ansicht" hidden>
+    <header class="titelzeile"><span class="titel">📺 Fernsehen</span><span class="tipp">Sender aussuchen und OK drücken</span></header>
+    <div id="senderliste" class="raster"></div>
+    <footer class="fuss">Beim Fernsehen: <b>Pfeil hoch / runter</b> wechselt den Sender · <b>Zurück</b> zur Startseite</footer>
+  </section>
+
+  <!-- 3. Mediatheken -->
+  <section id="mediathek" class="ansicht" hidden>
+    <header class="titelzeile"><span class="titel">🎬 Mediathek</span><span class="tipp">Sendungen zum Nachschauen</span></header>
+    <div id="mediathekliste" class="raster gross"></div>
+    <footer class="fuss"><b>Zurück</b>-Taste: zur Startseite</footer>
+  </section>
+
+  <!-- 4. Info-Kanal -->
+  <section id="info" class="ansicht" hidden>
+    <header class="titelzeile">
+      <span class="titel" id="info-titel">📰 Neues aus der Gegend</span>
+      <span class="tipp" id="info-stand"></span>
+    </header>
+    <article id="folie" class="folie fokus"></article>
+    <footer class="fuss"><b>◀ ▶</b> blättern · <b>OK</b> <span id="ok-text">vorlesen</span> · <b>Zurück</b> zur Startseite</footer>
+  </section>
+
+  <div id="meldung" class="meldung" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

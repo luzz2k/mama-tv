@@ -1,0 +1,148 @@
+{
+    "erstellt":  null,
+    "ort":  "Ostrhauderfehn",
+    "umkreis_km":  25,
+    "ueberblick":  "Hier erscheint bald jeden Tag eine kurze Zusammenfassung, was in Ihrer Gegend los ist. Die Meldungen kommen aus der Zeitung, von der Polizei, aus dem Internet und von YouTube.",
+    "beitraege":  [
+                      {
+                          "titel":  "So funktioniert der Info-Kanal",
+                          "text":  "Mit den Pfeiltasten links und rechts blättern Sie zur nächsten Meldung. Mit OK liest der Fernseher die Meldung vor. Nach einer halben Minute geht es von allein weiter.",
+                          "kategorie":  "Nachrichten",
+                          "ort":  "",
+                          "wichtigkeit":  2,
+                          "quelle":  "Beispiel",
+                          "zeit":  null
+                      },
+                      {
+                          "titel":  "Zurück geht es immer mit Zurück",
+                          "text":  "Die Zurück-Taste auf der Fernbedienung bringt Sie immer zur Startseite mit den drei großen Feldern.",
+                          "kategorie":  "Veranstaltungen",
+                          "ort":  "",
+                          "wichtigkeit":  1,
+                          "quelle":  "Beispiel",
+                          "zeit":  null
+                      }
+                  ],
+    "sender":  [
+                   {
+                       "name":  "Das Erste",
+                       "url":  "https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8"
+                   },
+                   {
+                       "name":  "ZDF",
+                       "url":  "https://zdf-hls-15.akamaized.net/hls/live/2016498/de/high/master.m3u8"
+                   },
+                   {
+                       "name":  "NDR",
+                       "url":  "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8"
+                   },
+                   {
+                       "name":  "Radio Bremen",
+                       "url":  "https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master.m3u8"
+                   },
+                   {
+                       "name":  "3sat",
+                       "url":  "https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/high/master.m3u8"
+                   },
+                   {
+                       "name":  "arte",
+                       "url":  "https://artesimulcast.akamaized.net/hls/live/2030993/artelive_de/index.m3u8"
+                   },
+                   {
+                       "name":  "phoenix",
+                       "url":  "https://zdf-hls-19.akamaized.net/hls/live/2016502/de/high/master.m3u8"
+                   },
+                   {
+                       "name":  "tagesschau24",
+                       "url":  "https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8"
+                   },
+                   {
+                       "name":  "ZDFneo",
+                       "url":  "https://zdf-hls-16.akamaized.net/hls/live/2016499/de/high/master.m3u8"
+                   },
+                   {
+                       "name":  "ZDFinfo",
+                       "url":  "https://zdf-hls-17.akamaized.net/hls/live/2016500/de/high/master.m3u8"
+                   },
+                   {
+                       "name":  "ONE",
+                       "url":  "https://mcdn-one.ard.de/ardone/hls/master.m3u8"
+                   },
+                   {
+                       "name":  "ARD alpha",
+                       "url":  "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8"
+                   },
+                   {
+                       "name":  "KiKA",
+                       "url":  "https://kikageohls.akamaized.net/hls/live/2022693/livetvkika_de/master.m3u8"
+                   },
+                   {
+                       "name":  "WDR",
+                       "url":  "https://wdrfs247.akamaized.net/hls/live/681509/wdr_msl4_fs247/index.m3u8"
+                   },
+                   {
+                       "name":  "BR",
+                       "url":  "https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8"
+                   },
+                   {
+                       "name":  "SWR BW",
+                       "url":  "https://swrbwd-hls.akamaized.net/hls/live/2018672/swrbwd/master.m3u8"
+                   },
+                   {
+                       "name":  "SWR RP",
+                       "url":  "https://swrrpd-hls.akamaized.net/hls/live/2018676/swrrpd/master.m3u8"
+                   },
+                   {
+                       "name":  "MDR",
+                       "url":  "https://mdrtvsnhls.akamaized.net/hls/live/2016928/mdrtvsn/index.m3u8"
+                   },
+                   {
+                       "name":  "hr",
+                       "url":  "https://hrhls.akamaized.net/hls/live/2024525/hrhls/index.m3u8"
+                   },
+                   {
+                       "name":  "rbb",
+                       "url":  "https://rbb-hls-berlin.akamaized.net/hls/live/2017824/rbb_berlin/index.m3u8"
+                   },
+                   {
+                       "name":  "SR",
+                       "url":  "https://srfs.akamaized.net/hls/live/689649/srfsgeo/index.m3u8"
+                   }
+               ],
+    "mediatheken":  [
+                        {
+                            "name":  "ARD Mediathek",
+                            "pakete":  [
+                                           "de.swr.avp.ard.tv",
+                                           "de.swr.avp.ard.phone"
+                                       ],
+                            "suchwort":  "ARD",
+                            "farbe":  "#1c4f9c"
+                        },
+                        {
+                            "name":  "ZDF Mediathek",
+                            "pakete":  [
+                                           "com.zdf.android.mediathek"
+                                       ],
+                            "suchwort":  "ZDF",
+                            "farbe":  "#f07800"
+                        },
+                        {
+                            "name":  "arte",
+                            "pakete":  [
+                                           "tv.arte.plus7"
+                                       ],
+                            "suchwort":  "arte",
+                            "farbe":  "#333333"
+                        },
+                        {
+                            "name":  "YouTube",
+                            "pakete":  [
+                                           "com.google.android.youtube.tv",
+                                           "com.google.android.youtube"
+                                       ],
+                            "suchwort":  "YouTube",
+                            "farbe":  "#cc0000"
+                        }
+                    ]
+}

@@ -1,0 +1,91 @@
+{
+  "_hinweis": "Diese Datei steuert die App. Nach einer Änderung hier zeigt der Fernseher die neuen Werte spätestens nach dem nächsten Lauf (alle 3 Stunden) an. Keine App-Neuinstallation nötig.",
+
+  "ort": "Ostrhauderfehn",
+  "plz": "26842",
+  "umkreis_km": 25,
+  "breitengrad": 53.1468,
+  "laengengrad": 7.6136,
+
+  "ki_modell": "claude-opus-5-5",
+  "max_beitraege": 25,
+  "max_alter_tage": 2,
+
+  "zeitung_rss": [
+    {
+      "_hinweis": "GA und OZ haben keinen eigenen RSS-Feed, darum über Google News nur für diese Seiten.",
+      "name": "General-Anzeiger (GA online)",
+      "url": "https://news.google.com/rss/search?q=site%3Aga-online.de%20when%3A2d&hl=de&gl=DE&ceid=DE:de"
+    },
+    {
+      "name": "Ostfriesen-Zeitung (OZ online)",
+      "url": "https://news.google.com/rss/search?q=site%3Aoz-online.de%20when%3A2d&hl=de&gl=DE&ceid=DE:de"
+    },
+    {
+      "name": "NDR Oldenburg/Ostfriesland",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/oldenburg_ostfriesland/index~rss2.xml"
+    }
+  ],
+
+  "polizei_rss": [
+    {
+      "name": "Polizei Leer/Emden",
+      "url": "https://www.presseportal.de/rss/dienststelle_104235.rss2"
+    },
+    {
+      "_hinweis": "zuständig für Papenburg",
+      "name": "Polizei Emsland",
+      "url": "https://www.presseportal.de/rss/dienststelle_104234.rss2"
+    },
+    {
+      "_hinweis": "zuständig für Saterland und Barßel",
+      "name": "Polizei Cloppenburg",
+      "url": "https://www.presseportal.de/rss/dienststelle_70090.rss2"
+    }
+  ],
+
+  "weitere_rss": [],
+
+  "mastodon_hashtags": ["Ostfriesland", "Rhauderfehn", "Ostrhauderfehn"],
+  "mastodon_server": "https://mastodon.social",
+
+  "youtube_kanaele": [
+    {
+      "_beispiel": "Lokale YouTube-Kanäle (Regionalfernsehen, Stadt, Vereine). Die Kanal-ID beginnt mit UC...",
+      "name": "",
+      "kanal_id": ""
+    }
+  ],
+  "youtube_suche": true,
+
+  "sender": [
+    { "name": "Das Erste",    "url": "https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8" },
+    { "name": "ZDF",          "url": "https://zdf-hls-15.akamaized.net/hls/live/2016498/de/high/master.m3u8" },
+    { "name": "NDR",          "url": "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8" },
+    { "name": "Radio Bremen", "url": "https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master.m3u8" },
+    { "name": "3sat",         "url": "https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/high/master.m3u8" },
+    { "name": "arte",         "url": "https://artesimulcast.akamaized.net/hls/live/2030993/artelive_de/index.m3u8" },
+    { "name": "phoenix",      "url": "https://zdf-hls-19.akamaized.net/hls/live/2016502/de/high/master.m3u8" },
+    { "name": "tagesschau24", "url": "https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8" },
+    { "name": "ZDFneo",       "url": "https://zdf-hls-16.akamaized.net/hls/live/2016499/de/high/master.m3u8" },
+    { "name": "ZDFinfo",      "url": "https://zdf-hls-17.akamaized.net/hls/live/2016500/de/high/master.m3u8" },
+    { "name": "ONE",          "url": "https://mcdn-one.ard.de/ardone/hls/master.m3u8" },
+    { "name": "ARD alpha",    "url": "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8" },
+    { "name": "KiKA",         "url": "https://kikageohls.akamaized.net/hls/live/2022693/livetvkika_de/master.m3u8" },
+    { "name": "WDR",          "url": "https://wdrfs247.akamaized.net/hls/live/681509/wdr_msl4_fs247/index.m3u8" },
+    { "name": "BR",           "url": "https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8" },
+    { "name": "SWR BW",       "url": "https://swrbwd-hls.akamaized.net/hls/live/2018672/swrbwd/master.m3u8" },
+    { "name": "SWR RP",       "url": "https://swrrpd-hls.akamaized.net/hls/live/2018676/swrrpd/master.m3u8" },
+    { "name": "MDR",          "url": "https://mdrtvsnhls.akamaized.net/hls/live/2016928/mdrtvsn/index.m3u8" },
+    { "name": "hr",           "url": "https://hrhls.akamaized.net/hls/live/2024525/hrhls/index.m3u8" },
+    { "name": "rbb",          "url": "https://rbb-hls-berlin.akamaized.net/hls/live/2017824/rbb_berlin/index.m3u8" },
+    { "name": "SR",           "url": "https://srfs.akamaized.net/hls/live/689649/srfsgeo/index.m3u8" }
+  ],
+
+  "mediatheken": [
+    { "name": "ARD Mediathek", "pakete": ["de.swr.avp.ard.tv", "de.swr.avp.ard.phone"], "suchwort": "ARD", "farbe": "#1c4f9c" },
+    { "name": "ZDF Mediathek", "pakete": ["com.zdf.android.mediathek"], "suchwort": "ZDF", "farbe": "#f07800" },
+    { "name": "arte",          "pakete": ["tv.arte.plus7"], "suchwort": "arte", "farbe": "#333333" },
+    { "name": "YouTube",       "pakete": ["com.google.android.youtube.tv", "com.google.android.youtube"], "suchwort": "YouTube", "farbe": "#cc0000" }
+  ]
+}

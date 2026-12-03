@@ -1,0 +1,189 @@
+/* Alles in vw/vh, damit es auf jedem Fernseher gleich groß aussieht. */
+html { font-size: 1.55vw; }
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  height: 100vh;
+  overflow: hidden;
+  background: radial-gradient(ellipse at top, #16324f 0%, #0d1b2a 70%);
+  color: #fff;
+  font-family: "Roboto", "Noto Sans", Arial, sans-serif;
+  cursor: none;
+}
+[hidden] { display: none !important; }
+
+.ansicht {
+  height: 100vh;
+  padding: 2rem 3.5rem 1.2rem;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ---------- Startseite ---------- */
+.kopf { display: flex; justify-content: space-between; align-items: flex-start; }
+.gruss { font-size: 3.4rem; font-weight: 700; }
+.datum { font-size: 2rem; color: #b8c7d9; margin-top: .3rem; }
+.uhr { font-size: 5.5rem; font-weight: 300; letter-spacing: .1rem; }
+
+.kacheln {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2.5rem;
+  align-items: center;
+  margin-top: 1rem;
+}
+.kachel {
+  height: 50vh;
+  border-radius: 2rem;
+  background: var(--farbe);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 1.5rem;
+  border: .5rem solid transparent;
+  transition: transform .15s ease, box-shadow .15s ease;
+  opacity: .82;
+}
+.kachel .symbol { font-size: 7rem; line-height: 1.1; }
+.kachel .name { font-size: 2.8rem; font-weight: 700; margin-top: 1rem; line-height: 1.15; }
+
+.neueste {
+  font-size: 1.8rem;
+  background: rgba(255,255,255,.08);
+  border-radius: 1rem;
+  padding: 1rem 1.5rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.neueste b { color: #ffd54f; }
+
+/* ---------- Fokus: gut sichtbar ---------- */
+.aktiv {
+  border-color: #ffd54f !important;
+  transform: scale(1.06);
+  box-shadow: 0 0 0 .4rem rgba(255,213,79,.35), 0 1.5rem 3rem rgba(0,0,0,.5);
+  opacity: 1 !important;
+}
+
+/* ---------- Listen ---------- */
+.titelzeile {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+.titel { font-size: 2.7rem; font-weight: 700; white-space: nowrap; }
+.tipp { font-size: 1.7rem; color: #b8c7d9; white-space: nowrap; margin-left: 2rem; }
+.fuss { font-size: 1.6rem; color: #b8c7d9; margin-top: 1rem; text-align: center; }
+.fuss b { color: #fff; }
+
+.raster {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: 8.5rem;
+  gap: 1.5rem;
+  overflow: hidden;
+  padding: 1rem;
+  align-content: start;
+}
+.raster.gross { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 12rem; }
+.feld {
+  border-radius: 1.4rem;
+  background: var(--farbe, #24486e);
+  border: .45rem solid transparent;
+  display: flex;
+  align-items: center;
+  padding: 0 1.6rem;
+  font-size: 2.4rem;
+  font-weight: 700;
+  transition: transform .12s ease;
+  opacity: .85;
+}
+.raster.gross .feld { font-size: 3rem; justify-content: center; }
+.feld .nr {
+  font-size: 1.8rem;
+  min-width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  background: rgba(0,0,0,.3);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 1.2rem;
+  font-weight: 400;
+}
+
+/* ---------- Info-Kanal ---------- */
+.folie {
+  flex: 1;
+  border-radius: 2rem;
+  background: #f7f3e9;
+  color: #1b1b1b;
+  padding: 1.8rem 2.5rem;
+  display: flex;
+  gap: 2.5rem;
+  min-height: 0;
+  border: .45rem solid transparent;
+  overflow: hidden;
+}
+.folie.aktiv { transform: none; }
+.folie .inhalt { flex: 1; display: flex; flex-direction: column; min-width: 0; overflow: hidden; }
+.folie .marke {
+  align-self: flex-start;
+  font-size: 1.7rem;
+  font-weight: 700;
+  padding: .4rem 1.1rem;
+  border-radius: 2rem;
+  background: #0d3b66;
+  color: #fff;
+  margin-bottom: 1.2rem;
+}
+.folie .marke.wichtig { background: #c62828; }
+.folie h1 { font-size: 3rem; line-height: 1.15; margin: 0 0 1rem; }
+.folie p { font-size: 2.2rem; line-height: 1.4; margin: 0; }
+.folie .herkunft { margin-top: auto; padding-top: 1rem; font-size: 1.6rem; color: #5a5a5a; }
+.folie .bild {
+  width: 40%;
+  border-radius: 1.2rem;
+  background: #000 center/cover no-repeat;
+  position: relative;
+}
+.folie .bild::after {
+  content: "▶";
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 7rem;
+  color: rgba(255,255,255,.9);
+  text-shadow: 0 0 2rem rgba(0,0,0,.8);
+}
+.folie.ueberblick { background: #fff8d6; }
+.folie .leer { font-size: 2.4rem; margin: auto; text-align: center; color: #444; }
+
+.punkte { display: flex; justify-content: center; gap: .6rem; margin-top: 1rem; flex-wrap: wrap; }
+.punkte span { width: 1rem; height: 1rem; border-radius: 50%; background: rgba(255,255,255,.3); }
+.punkte span.an { background: #ffd54f; transform: scale(1.4); }
+
+/* ---------- Meldung ---------- */
+.meldung {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  max-width: 70vw;
+  background: #0d3b66;
+  border: .4rem solid #ffd54f;
+  border-radius: 1.6rem;
+  padding: 2.5rem 3rem;
+  font-size: 2.4rem;
+  text-align: center;
+  line-height: 1.4;
+  box-shadow: 0 2rem 5rem rgba(0,0,0,.6);
+}
