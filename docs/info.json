@@ -1,8 +1,8 @@
 {
- "erstellt": "2026-12-03T18:22:21.031214+00:00",
+ "erstellt": "2026-12-03T18:23:35.158712+00:00",
  "ort": "Ostrhauderfehn",
  "umkreis_km": 25,
- "ueberblick": "Es gibt 25 neue Meldungen aus Ostrhauderfehn und Umgebung: 19 allgemeine Nachrichten, 2 zum Verkehr, 2 von Polizei und Feuerwehr, 1 über Veranstaltungen und 1 aus Vereinen und Sport. Am meisten wird berichtet aus Leer, Papenburg und Friesoythe. Mit den Pfeiltasten können Sie blättern.",
+ "ueberblick": "Es gibt 25 neue Meldungen aus Ostrhauderfehn und Umgebung: 13 allgemeine Nachrichten, 6 über Veranstaltungen, 2 aus Vereinen und Sport, 2 zum Verkehr und 2 von Polizei und Feuerwehr. Am meisten wird berichtet aus Leer, Papenburg und Friesoythe. Mit den Pfeiltasten können Sie blättern.",
  "beitraege": [
   {
    "titel": "Konzert: Tenöre4you kündigen Gala-Mitsingkonzert in Ostrhauderfehn an",
@@ -40,7 +40,7 @@
   {
    "titel": "Ostrhauderfehn: Leuchtende Sterne in der Schifferstraße",
    "text": "Ausführlich steht es bei GA online.",
-   "kategorie": "Nachrichten",
+   "kategorie": "Veranstaltungen",
    "ort": "Ostrhauderfehn",
    "wichtigkeit": 2,
    "quelle": "GA online",
@@ -51,7 +51,7 @@
   {
    "titel": "Impressionen vom Weihnachtsmarkt Papenburg: So hell leuchtet die Innenstadt",
    "text": "Ausführlich steht es bei noz.de.",
-   "kategorie": "Nachrichten",
+   "kategorie": "Veranstaltungen",
    "ort": "Papenburg",
    "wichtigkeit": 2,
    "quelle": "noz.de",
@@ -73,21 +73,10 @@
   {
    "titel": "Serie A bis D: Weihnachtsverlosung Leer - die ersten Gewinnerlose stehen fest",
    "text": "Ausführlich steht es bei GA online.",
-   "kategorie": "Nachrichten",
+   "kategorie": "Veranstaltungen",
    "ort": "Leer",
    "wichtigkeit": 2,
    "quelle": "GA online",
-   "zeit": "2026-12-03T14:06:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Serie A bis D: Die ersten Gewinnerlose stehen fest - Weihnachtsverlosung Leer",
-   "text": "Ausführlich steht es bei OZ online.",
-   "kategorie": "Nachrichten",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "OZ online",
    "zeit": "2026-12-03T14:06:00+00:00",
    "video_id": null,
    "bild": null
@@ -106,7 +95,7 @@
   {
    "titel": "Programm: Evenburg in Leer wird zum Weihnachtsschloss",
    "text": "Ausführlich steht es bei OZ online.",
-   "kategorie": "Nachrichten",
+   "kategorie": "Veranstaltungen",
    "ort": "Leer",
    "wichtigkeit": 2,
    "quelle": "OZ online",
@@ -137,8 +126,8 @@
    "bild": null
   },
   {
-   "titel": "Pressemitteilung der Polizeiinspektion Leer/ Emden für den 03.12.2026",
-   "text": "Polizeiinspektion Leer/ Emden (ots) - ++ LKW-Fahrer übersieht PKW ++ PKW stoßen zusammen ++ Pedelec-Fahrer kollidieren ++ PKW-Fahrer überfährt rote Ampel und verletzt Fußgängerin ++ ++ A 28/Bereich Apen - LKW-Fahrer übersieht PKW ++ Am ...",
+   "titel": "Polizeibericht: LKW-Fahrer übersieht PKW",
+   "text": "Außerdem: PKW stoßen zusammen, Pedelec-Fahrer kollidieren, PKW-Fahrer überfährt rote Ampel und verletzt Fußgängerin, A 28/Bereich Apen - LKW-Fahrer übersieht PKW, Am.",
    "kategorie": "Polizei & Feuerwehr",
    "ort": "Leer",
    "wichtigkeit": 2,
@@ -183,7 +172,7 @@
   {
    "titel": "Digital fit: Erstmals Termine für Tablet-Schulungen von noz in Papenburg",
    "text": "Ausführlich steht es bei noz.de.",
-   "kategorie": "Nachrichten",
+   "kategorie": "Veranstaltungen",
    "ort": "Papenburg",
    "wichtigkeit": 2,
    "quelle": "noz.de",
@@ -199,17 +188,6 @@
    "wichtigkeit": 2,
    "quelle": "NDR Oldenburg/Ostfriesland",
    "zeit": "2026-12-03T07:48:52+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Wirtschaftsfaktor Tourismus: So viel Geld geben Urlauber im Landkreis Leer aus",
-   "text": "Ausführlich steht es bei GA online.",
-   "kategorie": "Nachrichten",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "GA online",
-   "zeit": "2026-12-03T06:05:00+00:00",
    "video_id": null,
    "bild": null
   },
@@ -249,7 +227,7 @@
   {
    "titel": "Trainerwechsel bei Blau-Weiß Ramsloh",
    "text": "Ausführlich steht es bei FuPa ⚽️.",
-   "kategorie": "Nachrichten",
+   "kategorie": "Vereine & Sport",
    "ort": "Ramsloh",
    "wichtigkeit": 2,
    "quelle": "FuPa ⚽️",
@@ -276,6 +254,28 @@
    "wichtigkeit": 2,
    "quelle": "om-online.de",
    "zeit": "2026-12-02T14:24:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Leeres Schwimmbecken und neue Heizungsanlage: Das wird gerade im Freizeitbad Saterland gemacht",
+   "text": "Ausführlich steht es bei om-online.de.",
+   "kategorie": "Nachrichten",
+   "ort": "Saterland",
+   "wichtigkeit": 2,
+   "quelle": "om-online.de",
+   "zeit": "2026-12-02T14:22:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Auftrag für Werft in Barßel: Wasserschutzpolizei in Niedersachsen erhält vier neue Boote",
+   "text": "Ausführlich steht es bei Mitteldeutsche Zeitung.",
+   "kategorie": "Nachrichten",
+   "ort": "Barßel",
+   "wichtigkeit": 2,
+   "quelle": "Mitteldeutsche Zeitung",
+   "zeit": "2026-12-02T14:05:00+00:00",
    "video_id": null,
    "bild": null
   }
