@@ -1,148 +1,405 @@
 {
-    "erstellt":  null,
-    "ort":  "Ostrhauderfehn",
-    "umkreis_km":  25,
-    "ueberblick":  "Hier erscheint bald jeden Tag eine kurze Zusammenfassung, was in Ihrer Gegend los ist. Die Meldungen kommen aus der Zeitung, von der Polizei, aus dem Internet und von YouTube.",
-    "beitraege":  [
-                      {
-                          "titel":  "So funktioniert der Info-Kanal",
-                          "text":  "Mit den Pfeiltasten links und rechts blättern Sie zur nächsten Meldung. Mit OK liest der Fernseher die Meldung vor. Nach einer halben Minute geht es von allein weiter.",
-                          "kategorie":  "Nachrichten",
-                          "ort":  "",
-                          "wichtigkeit":  2,
-                          "quelle":  "Beispiel",
-                          "zeit":  null
-                      },
-                      {
-                          "titel":  "Zurück geht es immer mit Zurück",
-                          "text":  "Die Zurück-Taste auf der Fernbedienung bringt Sie immer zur Startseite mit den drei großen Feldern.",
-                          "kategorie":  "Veranstaltungen",
-                          "ort":  "",
-                          "wichtigkeit":  1,
-                          "quelle":  "Beispiel",
-                          "zeit":  null
-                      }
-                  ],
-    "sender":  [
-                   {
-                       "name":  "Das Erste",
-                       "url":  "https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8"
-                   },
-                   {
-                       "name":  "ZDF",
-                       "url":  "https://zdf-hls-15.akamaized.net/hls/live/2016498/de/high/master.m3u8"
-                   },
-                   {
-                       "name":  "NDR",
-                       "url":  "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8"
-                   },
-                   {
-                       "name":  "Radio Bremen",
-                       "url":  "https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master.m3u8"
-                   },
-                   {
-                       "name":  "3sat",
-                       "url":  "https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/high/master.m3u8"
-                   },
-                   {
-                       "name":  "arte",
-                       "url":  "https://artesimulcast.akamaized.net/hls/live/2030993/artelive_de/index.m3u8"
-                   },
-                   {
-                       "name":  "phoenix",
-                       "url":  "https://zdf-hls-19.akamaized.net/hls/live/2016502/de/high/master.m3u8"
-                   },
-                   {
-                       "name":  "tagesschau24",
-                       "url":  "https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8"
-                   },
-                   {
-                       "name":  "ZDFneo",
-                       "url":  "https://zdf-hls-16.akamaized.net/hls/live/2016499/de/high/master.m3u8"
-                   },
-                   {
-                       "name":  "ZDFinfo",
-                       "url":  "https://zdf-hls-17.akamaized.net/hls/live/2016500/de/high/master.m3u8"
-                   },
-                   {
-                       "name":  "ONE",
-                       "url":  "https://mcdn-one.ard.de/ardone/hls/master.m3u8"
-                   },
-                   {
-                       "name":  "ARD alpha",
-                       "url":  "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8"
-                   },
-                   {
-                       "name":  "KiKA",
-                       "url":  "https://kikageohls.akamaized.net/hls/live/2022693/livetvkika_de/master.m3u8"
-                   },
-                   {
-                       "name":  "WDR",
-                       "url":  "https://wdrfs247.akamaized.net/hls/live/681509/wdr_msl4_fs247/index.m3u8"
-                   },
-                   {
-                       "name":  "BR",
-                       "url":  "https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8"
-                   },
-                   {
-                       "name":  "SWR BW",
-                       "url":  "https://swrbwd-hls.akamaized.net/hls/live/2018672/swrbwd/master.m3u8"
-                   },
-                   {
-                       "name":  "SWR RP",
-                       "url":  "https://swrrpd-hls.akamaized.net/hls/live/2018676/swrrpd/master.m3u8"
-                   },
-                   {
-                       "name":  "MDR",
-                       "url":  "https://mdrtvsnhls.akamaized.net/hls/live/2016928/mdrtvsn/index.m3u8"
-                   },
-                   {
-                       "name":  "hr",
-                       "url":  "https://hrhls.akamaized.net/hls/live/2024525/hrhls/index.m3u8"
-                   },
-                   {
-                       "name":  "rbb",
-                       "url":  "https://rbb-hls-berlin.akamaized.net/hls/live/2017824/rbb_berlin/index.m3u8"
-                   },
-                   {
-                       "name":  "SR",
-                       "url":  "https://srfs.akamaized.net/hls/live/689649/srfsgeo/index.m3u8"
-                   }
-               ],
-    "mediatheken":  [
-                        {
-                            "name":  "ARD Mediathek",
-                            "pakete":  [
-                                           "de.swr.avp.ard.tv",
-                                           "de.swr.avp.ard.phone"
-                                       ],
-                            "suchwort":  "ARD",
-                            "farbe":  "#1c4f9c"
-                        },
-                        {
-                            "name":  "ZDF Mediathek",
-                            "pakete":  [
-                                           "com.zdf.android.mediathek"
-                                       ],
-                            "suchwort":  "ZDF",
-                            "farbe":  "#f07800"
-                        },
-                        {
-                            "name":  "arte",
-                            "pakete":  [
-                                           "tv.arte.plus7"
-                                       ],
-                            "suchwort":  "arte",
-                            "farbe":  "#333333"
-                        },
-                        {
-                            "name":  "YouTube",
-                            "pakete":  [
-                                           "com.google.android.youtube.tv",
-                                           "com.google.android.youtube"
-                                       ],
-                            "suchwort":  "YouTube",
-                            "farbe":  "#cc0000"
-                        }
-                    ]
+ "erstellt": "2026-12-03T18:11:59.533316+00:00",
+ "ort": "Ostrhauderfehn",
+ "umkreis_km": 25,
+ "ueberblick": "",
+ "beitraege": [
+  {
+   "titel": "Konzert: Tenöre4you kündigen Gala-Mitsingkonzert in Ostrhauderfehn an",
+   "text": "Konzert: Tenöre4you kündigen Gala-Mitsingkonzert in Ostrhauderfehn an GA online",
+   "kategorie": "Nachrichten",
+   "ort": "",
+   "wichtigkeit": 2,
+   "quelle": "GA online",
+   "zeit": "2026-12-03T18:09:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Brüssel: Die Nato und der Ernstfall: Wann ist für das Militärbündnis eine rote Linie überschritten?",
+   "text": "Brüssel: Die Nato und der Ernstfall: Wann ist für das Militärbündnis eine rote Linie überschritten? GA online",
+   "kategorie": "Nachrichten",
+   "ort": "",
+   "wichtigkeit": 2,
+   "quelle": "GA online",
+   "zeit": "2026-12-03T17:37:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Hamburg: Deutschland streitet noch: In diesen europäischen Ländern ist Böllern verboten",
+   "text": "Hamburg: Deutschland streitet noch: In diesen europäischen Ländern ist Böllern verboten OZ online",
+   "kategorie": "Nachrichten",
+   "ort": "",
+   "wichtigkeit": 2,
+   "quelle": "OZ online",
+   "zeit": "2026-12-03T17:30:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "\"Grauer Bus\": Denkmal erinnert in Emden an die NS-Zeit",
+   "text": "Die Skulptur hat die Form eines grauen Busses, der in der NS-Zeit Menschen mit Beeinträchtigungen deportiert hat.",
+   "kategorie": "Nachrichten",
+   "ort": "",
+   "wichtigkeit": 2,
+   "quelle": "NDR Oldenburg/Ostfriesland",
+   "zeit": "2026-12-03T16:36:20+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Brand in Molbergen: Lagerhalle wird komplett zerstört",
+   "text": "Die Löscharbeiten zogen sich über mehrere Stunden. Im Einsatz war auch ein Löschroboter.",
+   "kategorie": "Nachrichten",
+   "ort": "",
+   "wichtigkeit": 2,
+   "quelle": "NDR Oldenburg/Ostfriesland",
+   "zeit": "2026-12-03T16:27:47+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Die Bilder des Tages aus Niedersachsen",
+   "text": "Spinnennetz im Zeteler Wald und Weihnachtsbaum-Rekord in Rinteln: Bilder von heute und den vergangenen Tagen.",
+   "kategorie": "Nachrichten",
+   "ort": "",
+   "wichtigkeit": 2,
+   "quelle": "NDR Oldenburg/Ostfriesland",
+   "zeit": "2026-12-03T16:18:18+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Bunderhammrich: Angus-Fleisch vom Biohof - dafür fahren Kunden weite Wege",
+   "text": "Bunderhammrich: Angus-Fleisch vom Biohof - dafür fahren Kunden weite Wege OZ online",
+   "kategorie": "Nachrichten",
+   "ort": "",
+   "wichtigkeit": 2,
+   "quelle": "OZ online",
+   "zeit": "2026-12-03T16:15:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Nach Feuer im Krankenhaus in Bremen: War es Brandstiftung?",
+   "text": "Ein 58-Jährige war bei dem Feuer im \"Klinikum Links der Weser\" in Bremen gestorben. Sieben Personen wurden zudem verletzt.",
+   "kategorie": "Nachrichten",
+   "ort": "",
+   "wichtigkeit": 2,
+   "quelle": "NDR Oldenburg/Ostfriesland",
+   "zeit": "2026-12-03T16:12:01+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Chronik seit 2023: So viele Autos landeten in den Kanälen des GA-Gebiets",
+   "text": "Chronik seit 2023: So viele Autos landeten in den Kanälen des GA-Gebiets GA online",
+   "kategorie": "Nachrichten",
+   "ort": "",
+   "wichtigkeit": 2,
+   "quelle": "GA online",
+   "zeit": "2026-12-03T16:10:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Hunde auf Beutezug: In Victorbur wächst die Angst vor den Huskys aus der Nachbarschaft",
+   "text": "Hunde auf Beutezug: In Victorbur wächst die Angst vor den Huskys aus der Nachbarschaft OZ online",
+   "kategorie": "Nachrichten",
+   "ort": "",
+   "wichtigkeit": 2,
+   "quelle": "OZ online",
+   "zeit": "2026-12-03T16:07:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Hamburg: Einsame Kinder: Sie brauchen Erwachsene, die hinschauen",
+   "text": "Hamburg: Einsame Kinder: Sie brauchen Erwachsene, die hinschauen GA online",
+   "kategorie": "Nachrichten",
+   "ort": "",
+   "wichtigkeit": 2,
+   "quelle": "GA online",
+   "zeit": "2026-12-03T16:00:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Niedersachsen kauft vier neue Streckenboote für die Wasserschutzpolizei – wir waren bereits an Bord",
+   "text": "Niedersachsen kauft vier neue Streckenboote für die Wasserschutzpolizei – wir waren bereits an Bord OM Online",
+   "kategorie": "Nachrichten",
+   "ort": "",
+   "wichtigkeit": 2,
+   "quelle": "OM Online",
+   "zeit": "2026-12-03T16:00:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Jugendhilfe in Chemnitz: Wer bekommt Geld, wer geht leer aus?",
+   "text": "Jugendhilfe in Chemnitz: Wer bekommt Geld, wer geht leer aus? Radio Chemnitz",
+   "kategorie": "Nachrichten",
+   "ort": "",
+   "wichtigkeit": 2,
+   "quelle": "Radio Chemnitz",
+   "zeit": "2026-12-03T15:55:38+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Fall in Leer: Staatenlos und ohne Geld - Mann wartet monatelang auf Konto",
+   "text": "Fall in Leer: Staatenlos und ohne Geld - Mann wartet monatelang auf Konto Ostfriesische Nachrichten",
+   "kategorie": "Nachrichten",
+   "ort": "",
+   "wichtigkeit": 2,
+   "quelle": "Ostfriesische Nachrichten",
+   "zeit": "2026-12-03T15:55:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "„Komplexe Situation“: Was Ronny Bensch zu seinem Aus bei BW Ramsloh sagt",
+   "text": "„Komplexe Situation“: Was Ronny Bensch zu seinem Aus bei BW Ramsloh sagt OM Online",
+   "kategorie": "Nachrichten",
+   "ort": "",
+   "wichtigkeit": 2,
+   "quelle": "OM Online",
+   "zeit": "2026-12-03T15:30:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Landmaschinenhändler Lankhorst baut in Thüle seinen Standort aus",
+   "text": "Landmaschinenhändler Lankhorst baut in Thüle seinen Standort aus OM Online",
+   "kategorie": "Nachrichten",
+   "ort": "",
+   "wichtigkeit": 2,
+   "quelle": "OM Online",
+   "zeit": "2026-12-03T15:30:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Ostrhauderfehn: Leuchtende Sterne in der Schifferstraße",
+   "text": "Ostrhauderfehn: Leuchtende Sterne in der Schifferstraße GA online",
+   "kategorie": "Nachrichten",
+   "ort": "",
+   "wichtigkeit": 2,
+   "quelle": "GA online",
+   "zeit": "2026-12-03T15:18:20+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Einsatz im Advent: Kalte Hände, großes Herz - Norder Ladies helfen mit 83 Kränzen",
+   "text": "Einsatz im Advent: Kalte Hände, großes Herz - Norder Ladies helfen mit 83 Kränzen OZ online",
+   "kategorie": "Nachrichten",
+   "ort": "",
+   "wichtigkeit": 2,
+   "quelle": "OZ online",
+   "zeit": "2026-12-03T15:04:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Impressionen vom Weihnachtsmarkt Papenburg: So hell leuchtet die Innenstadt",
+   "text": "Impressionen vom Weihnachtsmarkt Papenburg: So hell leuchtet die Innenstadt noz.de",
+   "kategorie": "Nachrichten",
+   "ort": "",
+   "wichtigkeit": 2,
+   "quelle": "noz.de",
+   "zeit": "2026-12-03T15:02:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "\"Müllblitzer\" für Schortens? Kameras gegen illegale Müllhaufen",
+   "text": "Illegale Müllablagerungen sollen durch Videoüberwachung bekämpft werden. CDU und Grüne im Stadtrat wollen das umsetzen.",
+   "kategorie": "Nachrichten",
+   "ort": "",
+   "wichtigkeit": 2,
+   "quelle": "NDR Oldenburg/Ostfriesland",
+   "zeit": "2026-12-03T14:43:47+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Magdeburg: Warum die Grünen wegen dem Regierungschef-Wahlverfahren vor Gericht ziehen",
+   "text": "Magdeburg: Warum die Grünen wegen dem Regierungschef-Wahlverfahren vor Gericht ziehen GA online",
+   "kategorie": "Nachrichten",
+   "ort": "",
+   "wichtigkeit": 2,
+   "quelle": "GA online",
+   "zeit": "2026-12-03T14:36:46+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Inselbahn Langeoog sorgt für Advents-Überraschung",
+   "text": "Nur ein kleiner Kreis war laut Bürgermeister in die Verwandlung des Zuges eingeweiht.",
+   "kategorie": "Nachrichten",
+   "ort": "",
+   "wichtigkeit": 2,
+   "quelle": "NDR Oldenburg/Ostfriesland",
+   "zeit": "2026-12-03T14:28:59+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "OZ-Newsticker: Einsatz beim Ocean Wave - Feuerwehr rückte nach Norddeich aus",
+   "text": "OZ-Newsticker: Einsatz beim Ocean Wave - Feuerwehr rückte nach Norddeich aus OZ online",
+   "kategorie": "Nachrichten",
+   "ort": "",
+   "wichtigkeit": 2,
+   "quelle": "OZ online",
+   "zeit": "2026-12-03T14:25:15+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Tierseuche im Kreis Cloppenburg: Erneut Geflügelpest in Bösel - weitere 7800 Puten getötet",
+   "text": "Tierseuche im Kreis Cloppenburg: Erneut Geflügelpest in Bösel - weitere 7800 Puten getötet GA online",
+   "kategorie": "Nachrichten",
+   "ort": "",
+   "wichtigkeit": 2,
+   "quelle": "GA online",
+   "zeit": "2026-12-03T14:20:11+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Landgericht Aurich: Silke Plaisir gegen den Landkreis Leer - so lief der erste Prozesstag",
+   "text": "Landgericht Aurich: Silke Plaisir gegen den Landkreis Leer - so lief der erste Prozesstag GA online",
+   "kategorie": "Nachrichten",
+   "ort": "",
+   "wichtigkeit": 2,
+   "quelle": "GA online",
+   "zeit": "2026-12-03T14:17:42+00:00",
+   "video_id": null,
+   "bild": null
+  }
+ ],
+ "sender": [
+  {
+   "name": "Das Erste",
+   "url": "https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8"
+  },
+  {
+   "name": "ZDF",
+   "url": "https://zdf-hls-15.akamaized.net/hls/live/2016498/de/high/master.m3u8"
+  },
+  {
+   "name": "NDR",
+   "url": "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8"
+  },
+  {
+   "name": "Radio Bremen",
+   "url": "https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master.m3u8"
+  },
+  {
+   "name": "3sat",
+   "url": "https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/high/master.m3u8"
+  },
+  {
+   "name": "arte",
+   "url": "https://artesimulcast.akamaized.net/hls/live/2030993/artelive_de/index.m3u8"
+  },
+  {
+   "name": "phoenix",
+   "url": "https://zdf-hls-19.akamaized.net/hls/live/2016502/de/high/master.m3u8"
+  },
+  {
+   "name": "tagesschau24",
+   "url": "https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8"
+  },
+  {
+   "name": "ZDFneo",
+   "url": "https://zdf-hls-16.akamaized.net/hls/live/2016499/de/high/master.m3u8"
+  },
+  {
+   "name": "ZDFinfo",
+   "url": "https://zdf-hls-17.akamaized.net/hls/live/2016500/de/high/master.m3u8"
+  },
+  {
+   "name": "ONE",
+   "url": "https://mcdn-one.ard.de/ardone/hls/master.m3u8"
+  },
+  {
+   "name": "ARD alpha",
+   "url": "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8"
+  },
+  {
+   "name": "KiKA",
+   "url": "https://kikageohls.akamaized.net/hls/live/2022693/livetvkika_de/master.m3u8"
+  },
+  {
+   "name": "WDR",
+   "url": "https://wdrfs247.akamaized.net/hls/live/681509/wdr_msl4_fs247/index.m3u8"
+  },
+  {
+   "name": "BR",
+   "url": "https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8"
+  },
+  {
+   "name": "SWR BW",
+   "url": "https://swrbwd-hls.akamaized.net/hls/live/2018672/swrbwd/master.m3u8"
+  },
+  {
+   "name": "SWR RP",
+   "url": "https://swrrpd-hls.akamaized.net/hls/live/2018676/swrrpd/master.m3u8"
+  },
+  {
+   "name": "MDR",
+   "url": "https://mdrtvsnhls.akamaized.net/hls/live/2016928/mdrtvsn/index.m3u8"
+  },
+  {
+   "name": "hr",
+   "url": "https://hrhls.akamaized.net/hls/live/2024525/hrhls/index.m3u8"
+  },
+  {
+   "name": "rbb",
+   "url": "https://rbb-hls-berlin.akamaized.net/hls/live/2017824/rbb_berlin/index.m3u8"
+  },
+  {
+   "name": "SR",
+   "url": "https://srfs.akamaized.net/hls/live/689649/srfsgeo/index.m3u8"
+  }
+ ],
+ "mediatheken": [
+  {
+   "name": "ARD Mediathek",
+   "pakete": [
+    "de.swr.avp.ard.tv",
+    "de.swr.avp.ard.phone"
+   ],
+   "suchwort": "ARD",
+   "farbe": "#1c4f9c"
+  },
+  {
+   "name": "ZDF Mediathek",
+   "pakete": [
+    "com.zdf.android.mediathek"
+   ],
+   "suchwort": "ZDF",
+   "farbe": "#f07800"
+  },
+  {
+   "name": "arte",
+   "pakete": [
+    "tv.arte.plus7"
+   ],
+   "suchwort": "arte",
+   "farbe": "#333333"
+  },
+  {
+   "name": "YouTube",
+   "pakete": [
+    "com.google.android.youtube.tv",
+    "com.google.android.youtube"
+   ],
+   "suchwort": "YouTube",
+   "farbe": "#cc0000"
+  }
+ ]
 }
