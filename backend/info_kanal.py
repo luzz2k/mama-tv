@@ -399,8 +399,8 @@ def mit_claude(cfg: dict, orte: list[str], quellen: list[dict]) -> dict | None:
 THEMEN = [
     ("Polizei & Feuerwehr", r"Polizei|Feuerwehr|Unfall|Brand|Einbruch|Diebstahl|Betrug|Betrüger|verletzt|Rettung|Promille|Flucht"),
     ("Verkehr", r"Straße|Sperrung|gesperrt|Baustelle|Umleitung|Verkehr|Bus|Bahn|Brücke|Radweg|Ampel"),
-    ("Veranstaltungen", r"Konzert|Markt|Fest|Feier|Ausstellung|Gottesdienst|Basar|Lesung|Theater|Veranstaltung|Advent|Nikolaus|Kino|Führung"),
-    ("Vereine & Sport", r"Verein|Fußball|Kreisliga|Bezirksliga|Landesliga|Turnier|Sport|Handball|Schützen|Germania|Meisterschaft"),
+    ("Veranstaltungen", r"Konzert|markt|Fest|Feier|Ausstellung|Gottesdienst|Basar|Lesung|Theater|Veranstaltung|Advent|Nikolaus|Kino|Führung|Weihnacht|Sterne|Termin"),
+    ("Vereine & Sport", r"Verein|Fußball|Kreisliga|Bezirksliga|Landesliga|Turnier|Sport|Handball|Schützen|Germania|Meisterschaft|Trainer|Blau-Weiß|Spieltag"),
     ("Wetter", r"Wetter|Sturm|Glätte|Schnee|Frost|Hochwasser|Gewitter|Regen"),
 ]
 VORSPANN = re.compile(r"^(POL-[A-Z]+|FW-[A-Z]+|GA-Newsticker|OZ-Newsticker|Newsticker)\s*:\s*", re.I)
@@ -413,7 +413,7 @@ def thema(q: dict) -> str:
         return "Polizei & Feuerwehr"
     text = f"{q['titel']} {q['text']}"
     for name, muster in THEMEN:
-        if re.search(muster, text):
+        if re.search(rf"\b(?:{muster})", text, re.I):
             return name
     return "Nachrichten"
 
@@ -421,6 +421,13 @@ def thema(q: dict) -> str:
 def saubere_meldung(q: dict) -> tuple[str, str]:
     titel = VORSPANN.sub("", q["titel"]).strip()
     text = q["text"]
+    # Tagesberichte der Polizei: "Pressemitteilung ... (ots) - ++ Unfall A ++ Einbruch B ++ ..."
+    if titel.lower().startswith("pressemitteilung") and "++" in text:
+        punkte = [p.strip(" .-") for p in text.split("++")]
+        punkte = [p for p in punkte if p and "(ots)" not in p]
+        if punkte:
+            titel = "Polizeibericht: " + punkte[0]
+            text = ("Außerdem: " + ", ".join(punkte[1:6]) + ".") if len(punkte) > 1 else ""
     if q["quelle"] and text.endswith(q["quelle"]):
         text = text[: -len(q["quelle"])].strip()
     nur = lambda s: re.sub(r"\W+", "", s.lower())  # noqa: E731
@@ -440,11 +447,17 @@ def ohne_ki(quellen: list[dict], orte: list[str], cfg: dict) -> tuple[str, list[
     damit das Wort "leer" nicht als Stadt Leer gilt)."""
     muster = [(o, re.compile(rf"(?<![\wÄÖÜäöüß]){re.escape(o)}(?![\wÄÖÜäöüß])")) for o in orte]
     liste = []
+    schon_da: set[frozenset] = set()
     for q in quellen:
         inhalt = f"{q['titel']} {q['text']}"
         ort = next((o for o, m in muster if m.search(inhalt)), None)
         if not ort:
             continue
+        # Gleiche Meldung aus zwei Zeitungen (Woerter in anderer Reihenfolge) nur einmal
+        woerter = frozenset(w for w in re.findall(r"\w{4,}", q["titel"].lower()))
+        if any(len(woerter & alt) >= 0.7 * max(1, min(len(woerter), len(alt))) for alt in schon_da):
+            continue
+        schon_da.add(woerter)
         titel, text = saubere_meldung(q)
         liste.append(
             {
