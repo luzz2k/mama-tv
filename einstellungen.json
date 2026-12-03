@@ -7,7 +7,7 @@
   "breitengrad": 53.1468,
   "laengengrad": 7.6136,
 
-  "ki_modell": "claude-opus-5-5",
+  "ki_modell": "claude-haiku-5-5",
   "max_beitraege": 25,
   "max_alter_tage": 2,
 

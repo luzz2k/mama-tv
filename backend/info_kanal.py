@@ -350,7 +350,7 @@ erzählen würde. Ohne Begrüßung."""
 
 def mit_claude(cfg: dict, orte: list[str], quellen: list[dict]) -> dict | None:
     if not os.environ.get("ANTHROPIC_API_KEY"):
-        log("Kein ANTHROPIC_API_KEY: Info-Kanal ohne KI-Zusammenfassung.")
+        log("Kein ANTHROPIC_API_KEY: kostenloser Modus (Ortsfilter, keine KI).")
         return None
     import anthropic
 
@@ -394,26 +394,102 @@ def mit_claude(cfg: dict, orte: list[str], quellen: list[dict]) -> dict | None:
 # ---------------------------------------------------------------- Ausgabe
 
 
-def beitraege_bauen(ki: dict | None, quellen: list[dict], cfg: dict) -> tuple[str, list[dict]]:
+# ---------------------------------------------------------------- Ohne KI (kostenlos)
+
+THEMEN = [
+    ("Polizei & Feuerwehr", r"Polizei|Feuerwehr|Unfall|Brand|Einbruch|Diebstahl|Betrug|Betrüger|verletzt|Rettung|Promille|Flucht"),
+    ("Verkehr", r"Straße|Sperrung|gesperrt|Baustelle|Umleitung|Verkehr|Bus|Bahn|Brücke|Radweg|Ampel"),
+    ("Veranstaltungen", r"Konzert|Markt|Fest|Feier|Ausstellung|Gottesdienst|Basar|Lesung|Theater|Veranstaltung|Advent|Nikolaus|Kino|Führung"),
+    ("Vereine & Sport", r"Verein|Fußball|Kreisliga|Bezirksliga|Landesliga|Turnier|Sport|Handball|Schützen|Germania|Meisterschaft"),
+    ("Wetter", r"Wetter|Sturm|Glätte|Schnee|Frost|Hochwasser|Gewitter|Regen"),
+]
+VORSPANN = re.compile(r"^(POL-[A-Z]+|FW-[A-Z]+|GA-Newsticker|OZ-Newsticker|Newsticker)\s*:\s*", re.I)
+
+
+def thema(q: dict) -> str:
+    if q["art"] == "video":
+        return "Video"
+    if q["art"] == "polizei":
+        return "Polizei & Feuerwehr"
+    text = f"{q['titel']} {q['text']}"
+    for name, muster in THEMEN:
+        if re.search(muster, text):
+            return name
+    return "Nachrichten"
+
+
+def saubere_meldung(q: dict) -> tuple[str, str]:
+    titel = VORSPANN.sub("", q["titel"]).strip()
+    text = q["text"]
+    if q["quelle"] and text.endswith(q["quelle"]):
+        text = text[: -len(q["quelle"])].strip()
+    nur = lambda s: re.sub(r"\W+", "", s.lower())  # noqa: E731
+    if nur(text).startswith(nur(q["titel"])[:40]) or nur(text) in nur(q["titel"]):
+        text = ""  # Google News wiederholt nur die Schlagzeile
+    if len(text) > 450:
+        schnitt = text[:450]
+        ende = max(schnitt.rfind(". "), schnitt.rfind("! "), schnitt.rfind("? "))
+        text = schnitt[: ende + 1] if ende > 150 else gekuerzt(text, 450)
+    if not text:
+        text = f"Ausführlich steht es bei {q['quelle']}."
+    return titel, text
+
+
+def ohne_ki(quellen: list[dict], orte: list[str], cfg: dict) -> tuple[str, list[dict]]:
+    """Nur Meldungen, in denen der Ort oder ein Nachbarort vorkommt (Gross-/Kleinschreibung zaehlt,
+    damit das Wort "leer" nicht als Stadt Leer gilt)."""
+    muster = [(o, re.compile(rf"(?<![\wÄÖÜäöüß]){re.escape(o)}(?![\wÄÖÜäöüß])")) for o in orte]
+    liste = []
+    for q in quellen:
+        inhalt = f"{q['titel']} {q['text']}"
+        ort = next((o for o, m in muster if m.search(inhalt)), None)
+        if not ort:
+            continue
+        titel, text = saubere_meldung(q)
+        liste.append(
+            {
+                "titel": titel,
+                "text": text,
+                "kategorie": thema(q),
+                "ort": ort,
+                "wichtigkeit": 2,
+                "quelle": q["quelle"],
+                "zeit": q.get("zeit"),
+                "video_id": q.get("video_id"),
+                "bild": q.get("bild"),
+            }
+        )
+        if len(liste) >= cfg.get("max_beitraege", 25):
+            break
+
+    if not liste:
+        return "", []
+    anzahl: dict[str, int] = {}
+    for b in liste:
+        anzahl[b["kategorie"]] = anzahl.get(b["kategorie"], 0) + 1
+    wie = {
+        "Polizei & Feuerwehr": "von Polizei und Feuerwehr", "Veranstaltungen": "über Veranstaltungen",
+        "Verkehr": "zum Verkehr", "Vereine & Sport": "aus Vereinen und Sport", "Wetter": "zum Wetter",
+        "Video": "als Video", "Nachrichten": "allgemeine Nachrichten",
+    }
+    teile = [f"{n} {wie.get(k, k)}" for k, n in sorted(anzahl.items(), key=lambda x: -x[1])]
+    aufzaehlung = teile[0] if len(teile) == 1 else ", ".join(teile[:-1]) + " und " + teile[-1]
+    haeufig: dict[str, int] = {}
+    for b in liste:
+        haeufig[b["ort"]] = haeufig.get(b["ort"], 0) + 1
+    orte_oft = [o for o, _ in sorted(haeufig.items(), key=lambda x: -x[1])[:3]]
+    ueberblick = (
+        f"Es gibt {len(liste)} neue Meldungen aus {cfg['ort']} und Umgebung: {aufzaehlung}. "
+        f"Am meisten wird berichtet aus {', '.join(orte_oft[:-1]) + ' und ' + orte_oft[-1] if len(orte_oft) > 1 else orte_oft[0]}. "
+        "Mit den Pfeiltasten können Sie blättern."
+    )
+    return ueberblick, liste
+
+
+def beitraege_bauen(ki: dict | None, quellen: list[dict], cfg: dict, orte: list[str]) -> tuple[str, list[dict]]:
     nach_id = {q["id"]: q for q in quellen}
     if ki is None:
-        # Ohne KI: neueste Meldungen unveraendert anzeigen
-        liste = []
-        for q in quellen[: cfg.get("max_beitraege", 25)]:
-            liste.append(
-                {
-                    "titel": q["titel"],
-                    "text": q["text"],
-                    "kategorie": "Video" if q["art"] == "video" else "Nachrichten",
-                    "ort": "",
-                    "wichtigkeit": 2,
-                    "quelle": q["quelle"],
-                    "zeit": q.get("zeit"),
-                    "video_id": q.get("video_id"),
-                    "bild": q.get("bild"),
-                }
-            )
-        return "", liste
+        return ohne_ki(quellen, orte, cfg)
 
     liste = []
     for b in ki["beitraege"]:
@@ -452,7 +528,7 @@ def main() -> None:
     log(f"{len(quellen)} Meldungen gesammelt.")
 
     ki = mit_claude(cfg, orte, quellen) if quellen else None
-    ueberblick, beitraege = beitraege_bauen(ki, quellen, cfg)
+    ueberblick, beitraege = beitraege_bauen(ki, quellen, cfg, orte)
 
     ausgabe = {
         "erstellt": JETZT.isoformat(),

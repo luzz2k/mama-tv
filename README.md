@@ -97,15 +97,19 @@ Version deinstallieren. Es geht dabei nichts verloren, denn alle Einstellungen k
 
 ## Kosten
 
+**Aktuell läuft alles kostenlos**: Ohne `ANTHROPIC_API_KEY` zeigt der Info-Kanal nur Meldungen, in denen
+Ostrhauderfehn oder ein Nachbarort vorkommt, sortiert nach Themen, mit dem Originaltext der Zeitung.
+
 | Posten | Kosten |
 |---|---|
 | GitHub (Actions, Pages, Releases) | kostenlos |
 | YouTube Data API | kostenlos (Tageskontingent reicht für 6 Läufe) |
-| Claude-API mit `claude-opus-5-5` | grob 10–25 Cent pro Lauf, also etwa 0,60–1,50 € am Tag (geschätzt, nicht gemessen) |
+| *optional* Claude-API mit `claude-haiku-5-5` | ca. 0,4 Cent pro Lauf, rund 70 Cent im Monat (geschätzt) |
+| *optional* Claude-API mit `claude-opus-5-5` | grob 10–25 Cent pro Lauf, etwa 0,60–1,50 € am Tag (geschätzt) |
 
-Wer es günstiger möchte, trägt in `einstellungen.json` bei `"ki_modell"` z. B. `"claude-haiku-5-5"` ein
-(rund ein Vierzigstel der Kosten, Texte etwas einfacher). Unter <https://console.anthropic.com> lässt sich
-ein monatliches Ausgabenlimit setzen.
+Mit Claude werden die Meldungen in einfache Sprache umgeschrieben und genauer nach Nähe gefiltert. Dazu den
+Schlüssel als Secret `ANTHROPIC_API_KEY` eintragen und in `einstellungen.json` das `"ki_modell"` wählen.
+Bei Anthropic muss Guthaben vorab gekauft werden (mindestens 5 $).
 
 ## Was geht und was nicht
 
