@@ -1,9 +1,185 @@
 {
- "erstellt": "2026-12-04T09:51:28.664179+00:00",
+ "erstellt": "2026-12-04T18:36:06.810421+00:00",
  "ort": "Ostrhauderfehn",
  "umkreis_km": 25,
- "ueberblick": "Es gibt 25 neue Meldungen aus Ostrhauderfehn und Umgebung: 12 allgemeine Nachrichten, 6 über Veranstaltungen, 4 von Polizei und Feuerwehr, 2 aus Vereinen und Sport und 1 zum Verkehr. Am meisten wird berichtet aus Leer, Papenburg und Ostrhauderfehn. Mit den Pfeiltasten können Sie blättern.",
+ "ueberblick": "Es gibt 25 neue Meldungen aus Ostrhauderfehn und Umgebung: 17 allgemeine Nachrichten, 7 von Polizei und Feuerwehr und 1 über Veranstaltungen. Am meisten wird berichtet aus Leer, Papenburg und Friesoythe. Mit den Pfeiltasten können Sie blättern.",
  "beitraege": [
+  {
+   "titel": "Engagement in Papenburg: Hilfe für Kinder in Kenia - Benefizkonzert in Flachsmeer geplant",
+   "text": "Ausführlich steht es bei GA online.",
+   "kategorie": "Nachrichten",
+   "ort": "Papenburg",
+   "wichtigkeit": 2,
+   "quelle": "GA online",
+   "zeit": "2026-12-04T16:07:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Zusammenstoß: Unfall auf der B70 in Leer - Stau auf der Heisfelder Straße",
+   "text": "Ausführlich steht es bei OZ online.",
+   "kategorie": "Polizei & Feuerwehr",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "OZ online",
+   "zeit": "2026-12-04T15:37:26+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "„Ein Nagelstudio ist kein Versuchslabor“ – Nagelexpertin aus Barßel klärt über das Handwerk auf",
+   "text": "Ausführlich steht es bei OM Online.",
+   "kategorie": "Nachrichten",
+   "ort": "Barßel",
+   "wichtigkeit": 2,
+   "quelle": "OM Online",
+   "zeit": "2026-12-04T15:03:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Neue Bestrebungen: Wird das Rathaus in Filsum umgebaut?",
+   "text": "Ausführlich steht es bei OZ online.",
+   "kategorie": "Nachrichten",
+   "ort": "Filsum",
+   "wichtigkeit": 2,
+   "quelle": "OZ online",
+   "zeit": "2026-12-04T14:58:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "18 Paar Winterschuhe für Obdachlose in Leer gespendet",
+   "text": "Ausführlich steht es bei noz.de.",
+   "kategorie": "Nachrichten",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "noz.de",
+   "zeit": "2026-12-04T14:54:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "vhs Leer begrüßt Vorstand in neuer Zusammensetzung",
+   "text": "Ausführlich steht es bei noz.de.",
+   "kategorie": "Nachrichten",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "noz.de",
+   "zeit": "2026-12-04T14:42:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Unfall in Leer - Autos stoßen auf B70 in Heisfelde zusammen",
+   "text": "Ausführlich steht es bei GA online.",
+   "kategorie": "Polizei & Feuerwehr",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "GA online",
+   "zeit": "2026-12-04T14:25:56+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "370 Kurse auf 164 Seiten: Bildungswerk Friesoythe stellt neues Programm für 2027 vor",
+   "text": "Ausführlich steht es bei OM Online.",
+   "kategorie": "Nachrichten",
+   "ort": "Friesoythe",
+   "wichtigkeit": 2,
+   "quelle": "OM Online",
+   "zeit": "2026-12-04T13:31:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Unfall in Moormerland: Lkw landet an der L24 im Graben",
+   "text": "Ausführlich steht es bei OZ online.",
+   "kategorie": "Polizei & Feuerwehr",
+   "ort": "Moormerland",
+   "wichtigkeit": 2,
+   "quelle": "OZ online",
+   "zeit": "2026-12-04T13:22:58+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Unfall bei L24 in Moormerland - Lkw kommt von Fahrbahn ab",
+   "text": "Ausführlich steht es bei OZ online.",
+   "kategorie": "Polizei & Feuerwehr",
+   "ort": "Moormerland",
+   "wichtigkeit": 2,
+   "quelle": "OZ online",
+   "zeit": "2026-12-04T12:51:11+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Besondere Aktion: Warum bald zehn Nikoläuse auf Motorrädern durch Leer fahren",
+   "text": "Ausführlich steht es bei OZ online.",
+   "kategorie": "Nachrichten",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "OZ online",
+   "zeit": "2026-12-04T12:03:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Baudezernent geht: Jörn Reich verlässt den Landkreis Leer überraschend",
+   "text": "Ausführlich steht es bei OZ online.",
+   "kategorie": "Nachrichten",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "OZ online",
+   "zeit": "2026-12-04T11:44:23+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Pressemeldungen für den Nordkreis Cloppenburg",
+   "text": "Friesoythe - Versicherungskennzeichen entwendet Am Donnerstag, 03.12.2026, zwischen 06:40 und 11:15 Uhr, hat ein bislang unbekannter Täter das Versicherungskennzeichen eines zum Tatzeitpunkt in der Meeschenstraße in ...",
+   "kategorie": "Polizei & Feuerwehr",
+   "ort": "Friesoythe",
+   "wichtigkeit": 2,
+   "quelle": "Polizei Cloppenburg",
+   "zeit": "2026-12-04T10:54:59+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Creditreform SchuldnerAtlas 2026 Leer",
+   "text": "Ausführlich steht es bei Creditreform.",
+   "kategorie": "Nachrichten",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "Creditreform",
+   "zeit": "2026-12-04T10:49:20+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Burn-out und Glaube Thema im Sonntags-Impuls der Freikirchlichen Gemeinde Papenburg",
+   "text": "Ausführlich steht es bei noz.de.",
+   "kategorie": "Nachrichten",
+   "ort": "Papenburg",
+   "wichtigkeit": 2,
+   "quelle": "noz.de",
+   "zeit": "2026-12-04T10:35:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Rhauderfehn: Senioren bangen um Alltagshilfe, Helfer um ihre Jobs",
+   "text": "Ausführlich steht es bei OZ online.",
+   "kategorie": "Nachrichten",
+   "ort": "Rhauderfehn",
+   "wichtigkeit": 2,
+   "quelle": "OZ online",
+   "zeit": "2026-12-04T10:12:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
   {
    "titel": "Auf dem Rajen: 90-Jähriger fährt auf - Unfall mit drei Autos in Rhauderfehn",
    "text": "Ausführlich steht es bei OZ online.",
@@ -11,7 +187,7 @@
    "ort": "Rhauderfehn",
    "wichtigkeit": 2,
    "quelle": "OZ online",
-   "zeit": "2026-12-04T08:17:06+00:00",
+   "zeit": "2026-12-04T08:17:00+00:00",
    "video_id": null,
    "bild": null
   },
@@ -60,28 +236,6 @@
    "bild": null
   },
   {
-   "titel": "Konzert: Tenöre4you kündigen Gala-Mitsingkonzert in Ostrhauderfehn an",
-   "text": "Ausführlich steht es bei GA online.",
-   "kategorie": "Veranstaltungen",
-   "ort": "Ostrhauderfehn",
-   "wichtigkeit": 2,
-   "quelle": "GA online",
-   "zeit": "2026-12-03T18:09:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Fall in Leer: Staatenlos und ohne Geld - Mann wartet monatelang auf Konto",
-   "text": "Ausführlich steht es bei Ostfriesische Nachrichten.",
-   "kategorie": "Nachrichten",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "Ostfriesische Nachrichten",
-   "zeit": "2026-12-03T15:55:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
    "titel": "„Komplexe Situation“: Was Ronny Bensch zu seinem Aus bei BW Ramsloh sagt",
    "text": "Ausführlich steht es bei OM Online.",
    "kategorie": "Nachrichten",
@@ -89,28 +243,6 @@
    "wichtigkeit": 2,
    "quelle": "OM Online",
    "zeit": "2026-12-03T15:30:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Ostrhauderfehn: Leuchtende Sterne in der Schifferstraße",
-   "text": "Ausführlich steht es bei GA online.",
-   "kategorie": "Veranstaltungen",
-   "ort": "Ostrhauderfehn",
-   "wichtigkeit": 2,
-   "quelle": "GA online",
-   "zeit": "2026-12-03T15:18:20+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Impressionen vom Weihnachtsmarkt Papenburg: So hell leuchtet die Innenstadt",
-   "text": "Ausführlich steht es bei noz.de.",
-   "kategorie": "Veranstaltungen",
-   "ort": "Papenburg",
-   "wichtigkeit": 2,
-   "quelle": "noz.de",
-   "zeit": "2026-12-03T15:02:00+00:00",
    "video_id": null,
    "bild": null
   },
@@ -127,11 +259,11 @@
   },
   {
    "titel": "Serie A bis D: Weihnachtsverlosung Leer - die ersten Gewinnerlose stehen fest",
-   "text": "Ausführlich steht es bei GA online.",
+   "text": "Ausführlich steht es bei OZ online.",
    "kategorie": "Veranstaltungen",
    "ort": "Leer",
    "wichtigkeit": 2,
-   "quelle": "GA online",
+   "quelle": "OZ online",
    "zeit": "2026-12-03T14:06:00+00:00",
    "video_id": null,
    "bild": null
@@ -144,138 +276,6 @@
    "wichtigkeit": 2,
    "quelle": "noz.de",
    "zeit": "2026-12-03T12:56:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Programm: Evenburg in Leer wird zum Weihnachtsschloss",
-   "text": "Ausführlich steht es bei OZ online.",
-   "kategorie": "Veranstaltungen",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "OZ online",
-   "zeit": "2026-12-03T12:01:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Kommt Daniel Franziskus?: Supergau Kreisliga? So plant Germania Leer",
-   "text": "Ausführlich steht es bei OZ online.",
-   "kategorie": "Vereine & Sport",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "OZ online",
-   "zeit": "2026-12-03T11:58:08+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Verkehr: Unfälle auf der A28 bei Apen/Remels und Filsum",
-   "text": "Ausführlich steht es bei OZ online.",
-   "kategorie": "Verkehr",
-   "ort": "Filsum",
-   "wichtigkeit": 2,
-   "quelle": "OZ online",
-   "zeit": "2026-12-03T10:52:08+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Nach wenigen Monaten: Dezernent Jörn Reich verlässt den Landkreis Leer",
-   "text": "Ausführlich steht es bei noz.de.",
-   "kategorie": "Nachrichten",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "noz.de",
-   "zeit": "2026-12-03T08:33:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Papenburg - Einbruch in ein Einfamilienhaus",
-   "text": "Bislang unbekannte Täter haben sich zwischen Mittwoch, dem 02.12.2026 07:00 und 18:10 Uhr gewaltsam Zugang zu einem Einfamilienhaus an der Friedlandstraße in Papenburg verschafft. Dort durchsuchten die Täter die Räumlichkeiten. ...",
-   "kategorie": "Polizei & Feuerwehr",
-   "ort": "Papenburg",
-   "wichtigkeit": 2,
-   "quelle": "Polizei Emsland",
-   "zeit": "2026-12-03T08:25:40+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Digital fit: Erstmals Termine für Tablet-Schulungen von noz in Papenburg",
-   "text": "Ausführlich steht es bei noz.de.",
-   "kategorie": "Veranstaltungen",
-   "ort": "Papenburg",
-   "wichtigkeit": 2,
-   "quelle": "noz.de",
-   "zeit": "2026-12-03T08:24:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Trainerwechsel bei Blau-Weiß Ramsloh",
-   "text": "Ausführlich steht es bei FuPa ⚽️.",
-   "kategorie": "Vereine & Sport",
-   "ort": "Ramsloh",
-   "wichtigkeit": 2,
-   "quelle": "FuPa ⚽️",
-   "zeit": "2026-12-02T15:31:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "„Hier treffen Vergangenheit und Zukunft aufeinander”: Neueröffnung des Jugendtreffs Saterland und des Seeltersk-Kontoor",
-   "text": "Ausführlich steht es bei OM Online.",
-   "kategorie": "Nachrichten",
-   "ort": "Saterland",
-   "wichtigkeit": 2,
-   "quelle": "OM Online",
-   "zeit": "2026-12-02T14:24:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Leeres Schwimmbecken und neue Heizungsanlage: Das wird gerade im Freizeitbad Saterland gemacht",
-   "text": "Ausführlich steht es bei OM Online.",
-   "kategorie": "Nachrichten",
-   "ort": "Saterland",
-   "wichtigkeit": 2,
-   "quelle": "OM Online",
-   "zeit": "2026-12-02T14:22:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Auftrag für Werft in Barßel: Wasserschutzpolizei in Niedersachsen erhält vier neue Boote",
-   "text": "Ausführlich steht es bei Mitteldeutsche Zeitung.",
-   "kategorie": "Nachrichten",
-   "ort": "Barßel",
-   "wichtigkeit": 2,
-   "quelle": "Mitteldeutsche Zeitung",
-   "zeit": "2026-12-02T14:05:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Feuerwehr: Braucht Uplengen eine eigene Drehleiter?",
-   "text": "Ausführlich steht es bei OZ online.",
-   "kategorie": "Polizei & Feuerwehr",
-   "ort": "Uplengen",
-   "wichtigkeit": 2,
-   "quelle": "OZ online",
-   "zeit": "2026-12-02T13:25:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Bildergalerie für \"Neue Stolpersteine erinnern in Friesoythe an Familie Willner\"",
-   "text": "Ausführlich steht es bei Nordwest-Zeitung.",
-   "kategorie": "Nachrichten",
-   "ort": "Friesoythe",
-   "wichtigkeit": 2,
-   "quelle": "Nordwest-Zeitung",
-   "zeit": "2026-12-02T11:49:55+00:00",
    "video_id": null,
    "bild": null
   }
