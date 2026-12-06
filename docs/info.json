@@ -1,9 +1,75 @@
 {
- "erstellt": "2026-12-06T12:48:32.820200+00:00",
+ "erstellt": "2026-12-06T21:02:29.250633+00:00",
  "ort": "Ostrhauderfehn",
  "umkreis_km": 25,
- "ueberblick": "Es gibt 25 neue Meldungen aus Ostrhauderfehn und Umgebung: 12 allgemeine Nachrichten, 11 von Polizei und Feuerwehr, 1 über Veranstaltungen und 1 zum Wetter. Am meisten wird berichtet aus Papenburg, Leer und Barßel. Mit den Pfeiltasten können Sie blättern.",
+ "ueberblick": "Es gibt 23 neue Meldungen aus Ostrhauderfehn und Umgebung: 10 von Polizei und Feuerwehr, 8 allgemeine Nachrichten, 4 über Veranstaltungen und 1 zum Wetter. Am meisten wird berichtet aus Papenburg, Leer und Barßel. Mit den Pfeiltasten können Sie blättern.",
  "beitraege": [
+  {
+   "titel": "Unfall in Rhauderfehn - Auto kommt von Straße ab und landet im Kanal",
+   "text": "Ausführlich steht es bei GA online.",
+   "kategorie": "Polizei & Feuerwehr",
+   "ort": "Rhauderfehn",
+   "wichtigkeit": 2,
+   "quelle": "GA online",
+   "zeit": "2026-12-06T20:40:18+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Rhauderfehn: 93-Jährige landete mit Pkw im Untenender Kanal",
+   "text": "Ausführlich steht es bei GA online.",
+   "kategorie": "Nachrichten",
+   "ort": "Rhauderfehn",
+   "wichtigkeit": 2,
+   "quelle": "GA online",
+   "zeit": "2026-12-06T17:43:52+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Adventsmärkte: Viel los am zweiten Advent im Kreis Leer - das sind die Bilder",
+   "text": "Ausführlich steht es bei OZ online.",
+   "kategorie": "Veranstaltungen",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "OZ online",
+   "zeit": "2026-12-06T16:08:20+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Auf frischer Tat ertappt - Ehepaar überrascht Einbrecher in Papenburg",
+   "text": "Ausführlich steht es bei GA online.",
+   "kategorie": "Nachrichten",
+   "ort": "Papenburg",
+   "wichtigkeit": 2,
+   "quelle": "GA online",
+   "zeit": "2026-12-06T14:51:18+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "St. Nikolaus kam mit der „Angela von Barßel“",
+   "text": "Ausführlich steht es bei GA online.",
+   "kategorie": "Veranstaltungen",
+   "ort": "Barßel",
+   "wichtigkeit": 2,
+   "quelle": "GA online",
+   "zeit": "2026-12-06T14:31:46+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Weihnachtsmarkt in Leer",
+   "text": "Ausführlich steht es bei OZ online.",
+   "kategorie": "Veranstaltungen",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "OZ online",
+   "zeit": "2026-12-06T13:54:20+00:00",
+   "video_id": null,
+   "bild": null
+  },
   {
    "titel": "Gedenkfeier in Barßel: Kolpingsfamilie Barßel ehrt Mitglieder für bis zu 60 Jahre Treue",
    "text": "Ausführlich steht es bei GA online.",
@@ -12,17 +78,6 @@
    "wichtigkeit": 2,
    "quelle": "GA online",
    "zeit": "2026-12-06T12:03:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Einsatz: Auf frischer Tat ertappt - Ehepaar überrascht Einbrecher in Papenburg",
-   "text": "Ausführlich steht es bei OZ online.",
-   "kategorie": "Nachrichten",
-   "ort": "Papenburg",
-   "wichtigkeit": 2,
-   "quelle": "OZ online",
-   "zeit": "2026-12-06T11:50:39+00:00",
    "video_id": null,
    "bild": null
   },
@@ -115,6 +170,17 @@
    "bild": null
   },
   {
+   "titel": "Schomaker-Brüder schießen Leer ab",
+   "text": "Ausführlich steht es bei MV online.",
+   "kategorie": "Nachrichten",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "MV online",
+   "zeit": "2026-12-06T01:00:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
    "titel": "Mehr Geld für Ratsmitglieder in Papenburg: Das soll sich ab 2027 ändern",
    "text": "Ausführlich steht es bei noz.de.",
    "kategorie": "Nachrichten",
@@ -188,94 +254,6 @@
    "wichtigkeit": 2,
    "quelle": "noz.de",
    "zeit": "2026-12-05T06:32:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Engagement in Papenburg: Hilfe für Kinder in Kenia - Benefizkonzert in Flachsmeer geplant",
-   "text": "Ausführlich steht es bei GA online.",
-   "kategorie": "Nachrichten",
-   "ort": "Papenburg",
-   "wichtigkeit": 2,
-   "quelle": "GA online",
-   "zeit": "2026-12-04T16:07:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Zusammenstoß: Unfall auf der B70 in Leer - Stau auf der Heisfelder Straße",
-   "text": "Ausführlich steht es bei OZ online.",
-   "kategorie": "Polizei & Feuerwehr",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "OZ online",
-   "zeit": "2026-12-04T15:37:26+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "„Ein Nagelstudio ist kein Versuchslabor“ – Nagelexpertin aus Barßel klärt über das Handwerk auf",
-   "text": "Ausführlich steht es bei OM Online.",
-   "kategorie": "Nachrichten",
-   "ort": "Barßel",
-   "wichtigkeit": 2,
-   "quelle": "OM Online",
-   "zeit": "2026-12-04T15:03:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Neue Bestrebungen: Wird das Rathaus in Filsum umgebaut?",
-   "text": "Ausführlich steht es bei OZ online.",
-   "kategorie": "Nachrichten",
-   "ort": "Filsum",
-   "wichtigkeit": 2,
-   "quelle": "OZ online",
-   "zeit": "2026-12-04T14:58:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "18 Paar Winterschuhe für Obdachlose in Leer gespendet",
-   "text": "Ausführlich steht es bei noz.de.",
-   "kategorie": "Nachrichten",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "noz.de",
-   "zeit": "2026-12-04T14:54:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "vhs Leer begrüßt Vorstand in neuer Zusammensetzung",
-   "text": "Ausführlich steht es bei noz.de.",
-   "kategorie": "Nachrichten",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "noz.de",
-   "zeit": "2026-12-04T14:42:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Unfall in Leer - Autos stoßen auf B70 in Heisfelde zusammen",
-   "text": "Ausführlich steht es bei GA online.",
-   "kategorie": "Polizei & Feuerwehr",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "GA online",
-   "zeit": "2026-12-04T14:25:56+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "370 Kurse auf 164 Seiten: Bildungswerk Friesoythe stellt neues Programm für 2027 vor",
-   "text": "Ausführlich steht es bei OM Online.",
-   "kategorie": "Nachrichten",
-   "ort": "Friesoythe",
-   "wichtigkeit": 2,
-   "quelle": "OM Online",
-   "zeit": "2026-12-04T13:31:00+00:00",
    "video_id": null,
    "bild": null
   }
