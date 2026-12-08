@@ -1,9 +1,152 @@
 {
- "erstellt": "2026-12-07T14:32:09.544748+00:00",
+ "erstellt": "2026-12-08T04:45:43.317082+00:00",
  "ort": "Ostrhauderfehn",
  "umkreis_km": 25,
- "ueberblick": "Es gibt 25 neue Meldungen aus Ostrhauderfehn und Umgebung: 17 allgemeine Nachrichten, 4 von Polizei und Feuerwehr, 3 über Veranstaltungen und 1 aus Vereinen und Sport. Am meisten wird berichtet aus Papenburg, Leer und Friesoythe. Mit den Pfeiltasten können Sie blättern.",
+ "ueberblick": "Es gibt 25 neue Meldungen aus Ostrhauderfehn und Umgebung: 15 allgemeine Nachrichten, 5 über Veranstaltungen, 4 von Polizei und Feuerwehr und 1 aus Vereinen und Sport. Am meisten wird berichtet aus Papenburg, Leer und Ostrhauderfehn. Mit den Pfeiltasten können Sie blättern.",
  "beitraege": [
+  {
+   "titel": "🏠 Leer stehendes Haus saniert + Letzte VW-Betriebsversammlung + Friedliches Klaasohm",
+   "text": "Ausführlich steht es bei Nordwest-Zeitung.",
+   "kategorie": "Nachrichten",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "Nordwest-Zeitung",
+   "zeit": "2026-12-08T03:44:14+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Papenburg: Stau nach Binnenschiff-Kollision auf der Ems",
+   "text": "Ausführlich steht es bei NDR.de.",
+   "kategorie": "Nachrichten",
+   "ort": "Papenburg",
+   "wichtigkeit": 2,
+   "quelle": "NDR.de",
+   "zeit": "2026-12-07T21:15:14+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Papenburg: MS Marino sinkt nach Schiffskollision in Seeschleuse",
+   "text": "Ausführlich steht es bei BILD.",
+   "kategorie": "Nachrichten",
+   "ort": "Papenburg",
+   "wichtigkeit": 2,
+   "quelle": "BILD",
+   "zeit": "2026-12-07T18:50:42+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Einsatz: Auto gerät in Ostrhauderfehn in Brand - Feuerwehr rückt aus",
+   "text": "Ausführlich steht es bei GA online.",
+   "kategorie": "Polizei & Feuerwehr",
+   "ort": "Ostrhauderfehn",
+   "wichtigkeit": 2,
+   "quelle": "GA online",
+   "zeit": "2026-12-07T17:06:54+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Zweifler liegen falsch: Wie Konditormeisterin Leonie (32) in Leer ihren eigenen Weg findet",
+   "text": "Ausführlich steht es bei OZ online.",
+   "kategorie": "Nachrichten",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "OZ online",
+   "zeit": "2026-12-07T17:01:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Veranstaltungen im Landkreis Leer: Von Leer (Ostfriesland) bis Holtland - Was ist los in der Region?",
+   "text": "Ausführlich steht es bei News.de.",
+   "kategorie": "Veranstaltungen",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "News.de",
+   "zeit": "2026-12-07T16:34:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Abenteuer: Nach drei Jahren Fernbeziehung geht Paar aus Leer auf Weltreise",
+   "text": "Ausführlich steht es bei GA online.",
+   "kategorie": "Nachrichten",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "GA online",
+   "zeit": "2026-12-07T16:32:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Schiffsunfall auf der Ems - Schleuse in Papenburg blockiert",
+   "text": "Ausführlich steht es bei Neue Westfälische.",
+   "kategorie": "Nachrichten",
+   "ort": "Papenburg",
+   "wichtigkeit": 2,
+   "quelle": "Neue Westfälische",
+   "zeit": "2026-12-07T15:58:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Weihnachten von Leer bis Lettland: Kleine Katalanen lieben im Advent ihren Caga Tió",
+   "text": "Ausführlich steht es bei GA online.",
+   "kategorie": "Veranstaltungen",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "GA online",
+   "zeit": "2026-12-07T15:05:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Binnenschiff liegt in Papenburg auf Grund - Klarheit über Loch",
+   "text": "Ausführlich steht es bei OZ online.",
+   "kategorie": "Nachrichten",
+   "ort": "Papenburg",
+   "wichtigkeit": 2,
+   "quelle": "OZ online",
+   "zeit": "2026-12-07T14:56:49+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Schiffe kollidieren auf der Ems bei Papenburg - Schiff halb versunken",
+   "text": "Nach der Kollision werde die Bergung in Papenburg (Kreis Emsland) aufwendig, so Einsatzkräfte. Ein Matrose kam ins Krankenhaus.",
+   "kategorie": "Nachrichten",
+   "ort": "Papenburg",
+   "wichtigkeit": 2,
+   "quelle": "NDR Oldenburg/Ostfriesland",
+   "zeit": "2026-12-07T14:49:38+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "\"Hand in Hand\": Das Projekt \"FrühStart\" aus Papenburg",
+   "text": "Ausführlich steht es bei NDR.de.",
+   "kategorie": "Nachrichten",
+   "ort": "Papenburg",
+   "wichtigkeit": 2,
+   "quelle": "NDR.de",
+   "zeit": "2026-12-07T14:29:52+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Gut Altenkamp 2027: Comedian Harmonists, Celloquartett und Hitchcock-Krimi in Papenburg",
+   "text": "Ausführlich steht es bei El-News.de.",
+   "kategorie": "Nachrichten",
+   "ort": "Papenburg",
+   "wichtigkeit": 2,
+   "quelle": "El-News.de",
+   "zeit": "2026-12-07T14:19:18+00:00",
+   "video_id": null,
+   "bild": null
+  },
   {
    "titel": "Johanna Kreienborg aus Friesoythe veröffentlicht Workbook für die Pflegeausbildung",
    "text": "Ausführlich steht es bei OM Online.",
@@ -38,17 +181,6 @@
    "bild": null
   },
   {
-   "titel": "Binnenschiff: Schiffsunfall auf der Ems - Schleuse in Papenburg blockiert",
-   "text": "Ausführlich steht es bei DIE ZEIT.",
-   "kategorie": "Nachrichten",
-   "ort": "Papenburg",
-   "wichtigkeit": 2,
-   "quelle": "DIE ZEIT",
-   "zeit": "2026-12-07T13:10:40+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
    "titel": "Mit Bildern: Mehr als ein Haarschnitt - ein Stück Weihnachten zum Mitnehmen in Leer",
    "text": "Ausführlich steht es bei GA online.",
    "kategorie": "Veranstaltungen",
@@ -56,17 +188,6 @@
    "wichtigkeit": 2,
    "quelle": "GA online",
    "zeit": "2026-12-07T13:01:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Schiffe kollidieren auf der Ems bei Papenburg - Schiff halb versunken",
-   "text": "Die Bergung könnte laut Feuerwehr aufwendig werden. Ein Matrose kam unterkühlt ins Krankenhaus.",
-   "kategorie": "Polizei & Feuerwehr",
-   "ort": "Papenburg",
-   "wichtigkeit": 2,
-   "quelle": "NDR Oldenburg/Ostfriesland",
-   "zeit": "2026-12-07T12:40:32+00:00",
    "video_id": null,
    "bild": null
   },
@@ -104,28 +225,6 @@
    "bild": null
   },
   {
-   "titel": "Am 26. September: Ergebnisse der niedersächsischen Landtagswahl in Papenburg",
-   "text": "Ausführlich steht es bei noz.de.",
-   "kategorie": "Nachrichten",
-   "ort": "Papenburg",
-   "wichtigkeit": 2,
-   "quelle": "noz.de",
-   "zeit": "2026-12-07T11:25:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "GA-Newsticker Binnenschiff liegt in Papenburg auf Grund – wie es weitergeht",
-   "text": "Ausführlich steht es bei GA online.",
-   "kategorie": "Nachrichten",
-   "ort": "Papenburg",
-   "wichtigkeit": 2,
-   "quelle": "GA online",
-   "zeit": "2026-12-07T11:05:52+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
    "titel": "„Sie schubst und schlägt immer meinen Kater“ – Prozess in Leer",
    "text": "Ausführlich steht es bei GA online.",
    "kategorie": "Nachrichten",
@@ -137,12 +236,23 @@
    "bild": null
   },
   {
+   "titel": "Cloppenburg/Vechta: Einbruchsversuch in Barßel",
+   "text": "Ausführlich steht es bei Newsflash24.",
+   "kategorie": "Polizei & Feuerwehr",
+   "ort": "Barßel",
+   "wichtigkeit": 2,
+   "quelle": "Newsflash24",
+   "zeit": "2026-12-07T10:49:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
    "titel": "Ostrhauderfehn: Sascha Laaken kandidiert 2027 nicht mehr für den Landtag",
-   "text": "Ausführlich steht es bei OZ online.",
+   "text": "Ausführlich steht es bei GA online.",
    "kategorie": "Nachrichten",
    "ort": "Ostrhauderfehn",
    "wichtigkeit": 2,
-   "quelle": "OZ online",
+   "quelle": "GA online",
    "zeit": "2026-12-07T10:44:15+00:00",
    "video_id": null,
    "bild": null
@@ -154,29 +264,7 @@
    "ort": "Burlage",
    "wichtigkeit": 2,
    "quelle": "GA online",
-   "zeit": "2026-12-07T09:44:14+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "92-Jährige landet mit Auto in Kanal in Rhauderfehn",
-   "text": "Ausführlich steht es bei noz.de.",
-   "kategorie": "Nachrichten",
-   "ort": "Rhauderfehn",
-   "wichtigkeit": 2,
-   "quelle": "noz.de",
-   "zeit": "2026-12-07T08:41:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "BBS I in Leer: Auszubildende holen drei Goldmedaillen beim Mettwurst-Wettbewerb",
-   "text": "Ausführlich steht es bei GA online.",
-   "kategorie": "Nachrichten",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "GA online",
-   "zeit": "2026-12-07T08:01:00+00:00",
+   "zeit": "2026-12-07T09:46:17+00:00",
    "video_id": null,
    "bild": null
   },
@@ -188,94 +276,6 @@
    "wichtigkeit": 2,
    "quelle": "Newsflash24",
    "zeit": "2026-12-07T07:55:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Was ist in der Seeschleuse Papenburg passiert? Binnenschiff nach Kollision auf der Ems leckgeschlagen",
-   "text": "Ausführlich steht es bei Nacionale.",
-   "kategorie": "Nachrichten",
-   "ort": "Papenburg",
-   "wichtigkeit": 2,
-   "quelle": "Nacionale",
-   "zeit": "2026-12-07T07:52:59+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Nach Kollision auf der Ems: Markus Bruns schildert die Havarie bei Papenburg",
-   "text": "Ausführlich steht es bei Kreisbote.",
-   "kategorie": "Nachrichten",
-   "ort": "Papenburg",
-   "wichtigkeit": 2,
-   "quelle": "Kreisbote",
-   "zeit": "2026-12-07T07:52:28+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Papenburg: MS Marino sinkt nach Schiffskollision in Seeschleuse",
-   "text": "Ausführlich steht es bei BILD.",
-   "kategorie": "Nachrichten",
-   "ort": "Papenburg",
-   "wichtigkeit": 2,
-   "quelle": "BILD",
-   "zeit": "2026-12-07T07:20:31+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Polizeibericht: Verkehrsunfallflucht",
-   "text": "Außerdem: mehrere Verstöße bei Verkehrskontrolle, Verkehrsunfall auf der A31, Pkw im Kanal, + Emden - Verkehrsunfallflucht auf Parkplatz eines Lebensmittelmarktes + Am Samstag, dem.",
-   "kategorie": "Polizei & Feuerwehr",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "Polizei Leer/Emden",
-   "zeit": "2026-12-07T07:20:29+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Binnenschiffe kollidieren auf der Ems bei Papenburg",
-   "text": "Ausführlich steht es bei NDR.de.",
-   "kategorie": "Nachrichten",
-   "ort": "Papenburg",
-   "wichtigkeit": 2,
-   "quelle": "NDR.de",
-   "zeit": "2026-12-07T07:00:39+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Papenburg: Kollision auf der Ems – Frachter läuft voll Wasser",
-   "text": "Ausführlich steht es bei Spiegel.",
-   "kategorie": "Nachrichten",
-   "ort": "Papenburg",
-   "wichtigkeit": 2,
-   "quelle": "Spiegel",
-   "zeit": "2026-12-07T05:48:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Leer stehendes Anwesen könnte zum Bio-Kälberhof werden",
-   "text": "Ausführlich steht es bei Merkur.",
-   "kategorie": "Nachrichten",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "Merkur",
-   "zeit": "2026-12-07T05:24:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Neues Gesetz geplant: Pflegedienst aus Surwold in großer Sorge",
-   "text": "Ausführlich steht es bei noz.de.",
-   "kategorie": "Nachrichten",
-   "ort": "Surwold",
-   "wichtigkeit": 2,
-   "quelle": "noz.de",
-   "zeit": "2026-12-07T05:13:00+00:00",
    "video_id": null,
    "bild": null
   }
