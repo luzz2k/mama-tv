@@ -1,9 +1,185 @@
 {
- "erstellt": "2026-12-10T08:00:11.457973+00:00",
+ "erstellt": "2026-12-11T02:59:03.122543+00:00",
  "ort": "Ostrhauderfehn",
  "umkreis_km": 25,
- "ueberblick": "Es gibt 25 neue Meldungen aus Ostrhauderfehn und Umgebung: 18 allgemeine Nachrichten, 4 von Polizei und Feuerwehr und 3 über Veranstaltungen. Am meisten wird berichtet aus Leer, Papenburg und Rhauderfehn. Mit den Pfeiltasten können Sie blättern.",
+ "ueberblick": "Es gibt 25 neue Meldungen aus Ostrhauderfehn und Umgebung: 16 allgemeine Nachrichten, 4 von Polizei und Feuerwehr, 2 über Veranstaltungen, 2 zum Verkehr und 1 zum Wetter. Am meisten wird berichtet aus Leer, Papenburg und Barßel. Mit den Pfeiltasten können Sie blättern.",
  "beitraege": [
+  {
+   "titel": "Wetter Leer (Ostfriesland) morgen: stündliche Vorhersage",
+   "text": "Ausführlich steht es bei wetter.net.",
+   "kategorie": "Wetter",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "wetter.net",
+   "zeit": "2026-12-10T20:49:09+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Nun sind wir auch hier im # FediVerse ! Der Standort Ostfriesland der Computertruhe e.V.…",
+   "text": "Ausführlich steht es bei Mastodon (Computertruhe e. V. (Ostfriesland)).",
+   "kategorie": "Nachrichten",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "Mastodon (Computertruhe e. V. (Ostfriesland))",
+   "zeit": "2026-12-10T19:13:35+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Aurich/Detern: Gewalt gegen Mutter - Tochter legt Revision ein",
+   "text": "Ausführlich steht es bei OZ online.",
+   "kategorie": "Nachrichten",
+   "ort": "Detern",
+   "wichtigkeit": 2,
+   "quelle": "OZ online",
+   "zeit": "2026-12-10T16:44:52+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Weihnachtsfeier beim Schützenverein Ostrhauderfehn",
+   "text": "Ausführlich steht es bei GA online.",
+   "kategorie": "Veranstaltungen",
+   "ort": "Ostrhauderfehn",
+   "wichtigkeit": 2,
+   "quelle": "GA online",
+   "zeit": "2026-12-10T16:39:21+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Lions Club Friesoythe spendet 2.000 Euro an die Jugendfeuerwehr",
+   "text": "Ausführlich steht es bei OM Online.",
+   "kategorie": "Nachrichten",
+   "ort": "Friesoythe",
+   "wichtigkeit": 2,
+   "quelle": "OM Online",
+   "zeit": "2026-12-10T14:14:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Auto brennt in Barßel in voller Ausdehnung",
+   "text": "Ausführlich steht es bei GA online.",
+   "kategorie": "Nachrichten",
+   "ort": "Barßel",
+   "wichtigkeit": 2,
+   "quelle": "GA online",
+   "zeit": "2026-12-10T13:18:10+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Einsatz: Auto steht auf Hofeinfahrt in Barßel in Vollbrand",
+   "text": "Ausführlich steht es bei OZ online.",
+   "kategorie": "Nachrichten",
+   "ort": "Barßel",
+   "wichtigkeit": 2,
+   "quelle": "OZ online",
+   "zeit": "2026-12-10T13:08:51+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Aktion +1: Tafel Rhauderfehn sammelt im E-Center Lebensmittel",
+   "text": "Ausführlich steht es bei GA online.",
+   "kategorie": "Nachrichten",
+   "ort": "Rhauderfehn",
+   "wichtigkeit": 2,
+   "quelle": "GA online",
+   "zeit": "2026-12-10T13:03:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Pressemeldung für den Nordkreis Cloppenburg",
+   "text": "Barßel - PKW brennt auf Hofeinfahrt Am Donnerstag, den 10.12.2026, wurde die Freiwillige Feuerwehr Barßel gegen 12:20 Uhr aufgrund eines PKW-Brandes in den Kiefernweg alarmiert. Diese löschte das in Vollbrand stehende ...",
+   "kategorie": "Polizei & Feuerwehr",
+   "ort": "Barßel",
+   "wichtigkeit": 2,
+   "quelle": "Polizei Cloppenburg",
+   "zeit": "2026-12-10T12:27:27+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Verkehr in Leer: Möglicher Kreisverkehr an der Südringbrücke wird untersucht",
+   "text": "Ausführlich steht es bei OZ online.",
+   "kategorie": "Verkehr",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "OZ online",
+   "zeit": "2026-12-10T12:02:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "McDonald’s in Papenburg: Oliver Pocher kommt nach Umbau zur Wiedereröffnung",
+   "text": "Ausführlich steht es bei noz.de.",
+   "kategorie": "Nachrichten",
+   "ort": "Papenburg",
+   "wichtigkeit": 2,
+   "quelle": "noz.de",
+   "zeit": "2026-12-10T11:40:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Gemeinde Rhauderfehn: Diese Straßen und Wege sollen in Rhauderfehn saniert werden",
+   "text": "Ausführlich steht es bei GA online.",
+   "kategorie": "Verkehr",
+   "ort": "Rhauderfehn",
+   "wichtigkeit": 2,
+   "quelle": "GA online",
+   "zeit": "2026-12-10T11:08:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Polizeibericht: Verkehrsunfallflucht",
+   "text": "Außerdem: Brand einer Kfz-Werkstatt, Pedelec-Fahrerin stürzt, PKW-Fahrer übersieht Fahrradfahrerin, PKW kollidiert mit Fußgängerin, Emden - Verkehrsunfallflucht.",
+   "kategorie": "Polizei & Feuerwehr",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "Polizei Leer/Emden",
+   "zeit": "2026-12-10T10:26:45+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Papenburg - Einbruch in ein Einfamilienhaus",
+   "text": "Bislang unbekannte Täter haben sich am Mittwoch, dem 09.12.2026, zwischen 14 und 18 Uhr gewaltsam Zugang zu einem Einfamilienhaus an der Straße \"An der Höchte\" in Papenburg verschafft. Anschließend durchsuchten sie die ...",
+   "kategorie": "Polizei & Feuerwehr",
+   "ort": "Papenburg",
+   "wichtigkeit": 2,
+   "quelle": "Polizei Emsland",
+   "zeit": "2026-12-10T09:14:30+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Tagung in Rhauderfehn: Klimaschutz im Kirchenkreis - Fenna Coners stellt sich vor",
+   "text": "Ausführlich steht es bei GA online.",
+   "kategorie": "Nachrichten",
+   "ort": "Rhauderfehn",
+   "wichtigkeit": 2,
+   "quelle": "GA online",
+   "zeit": "2026-12-10T09:01:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "„Sextextsextett“: Jürgen von der Lippe mit neuem Programm in Papenburg",
+   "text": "Ausführlich steht es bei noz.de.",
+   "kategorie": "Nachrichten",
+   "ort": "Papenburg",
+   "wichtigkeit": 2,
+   "quelle": "noz.de",
+   "zeit": "2026-12-10T08:37:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
   {
    "titel": "Großbrand in Papenburg zerstört Lebenswerk von Katharina Dillmann",
    "text": "Ausführlich steht es bei noz.de.",
@@ -60,28 +236,6 @@
    "bild": null
   },
   {
-   "titel": "Stadtbibliothek in Leer lädt zu einer Tauschbörse ein",
-   "text": "Ausführlich steht es bei noz.de.",
-   "kategorie": "Nachrichten",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "noz.de",
-   "zeit": "2026-12-09T14:39:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Rhauderfehn: Steht bald ein Hochzeitsherz vor dem Rathaus?",
-   "text": "Ausführlich steht es bei GA online.",
-   "kategorie": "Nachrichten",
-   "ort": "Rhauderfehn",
-   "wichtigkeit": 2,
-   "quelle": "GA online",
-   "zeit": "2026-12-09T14:31:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
    "titel": "Neue Gewichtsgrenze für Traktoren beim Karneval in Ramsloh geplant",
    "text": "Ausführlich steht es bei GA online.",
    "kategorie": "Nachrichten",
@@ -89,17 +243,6 @@
    "wichtigkeit": 2,
    "quelle": "GA online",
    "zeit": "2026-12-09T13:05:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Rhauderfehn: Paket mit Kabeln sorgt für Polizei-Großeinsatz",
-   "text": "Ein Mann in Rhauderfehn hatte die Polizei verständigt, nachdem er das Paket erhalten hatte. Der Inhalt war harmloser als gedacht.",
-   "kategorie": "Polizei & Feuerwehr",
-   "ort": "Rhauderfehn",
-   "wichtigkeit": 2,
-   "quelle": "NDR Oldenburg/Ostfriesland",
-   "zeit": "2026-12-09T12:49:33+00:00",
    "video_id": null,
    "bild": null
   },
@@ -126,17 +269,6 @@
    "bild": null
   },
   {
-   "titel": "Gemeinsames Adventssingen bei der Evenburg in Leer kommt an",
-   "text": "Ausführlich steht es bei noz.de.",
-   "kategorie": "Veranstaltungen",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "noz.de",
-   "zeit": "2026-12-09T10:54:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
    "titel": "Indian Papenburg lädt am 12. Dezember 2026 zum Bikenachten ein",
    "text": "Ausführlich steht es bei Motorrad & Reisen.",
    "kategorie": "Nachrichten",
@@ -144,138 +276,6 @@
    "wichtigkeit": 2,
    "quelle": "Motorrad & Reisen",
    "zeit": "2026-12-09T10:29:10+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Altes Bauwerk: Rathausbrücke in Leer soll saniert werden - so geht’s weiter",
-   "text": "Ausführlich steht es bei OZ online.",
-   "kategorie": "Nachrichten",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "OZ online",
-   "zeit": "2026-12-09T09:54:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Cloppenburg/Vechta: Kollision auf Tankstellengelände in Friesoythe",
-   "text": "Ausführlich steht es bei Newsflash24.",
-   "kategorie": "Nachrichten",
-   "ort": "Friesoythe",
-   "wichtigkeit": 2,
-   "quelle": "Newsflash24",
-   "zeit": "2026-12-09T09:54:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Pressemeldungen für den Nordkreis Cloppenburg",
-   "text": "Friesoythe - Unfall auf Tankstellegelände Am Dienstag, den 08.12.2026, kam es zu einem ungewöhnlichen Unfall auf einem Tankstellengelände an der Altenoyther Straße. Gegen 07:55 Uhr fuhr ein 29-jähriger PKW-Führer aus ...",
-   "kategorie": "Polizei & Feuerwehr",
-   "ort": "Friesoythe",
-   "wichtigkeit": 2,
-   "quelle": "Polizei Cloppenburg",
-   "zeit": "2026-12-09T09:19:51+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Polizeibericht: Taschendiebstahl",
-   "text": "Außerdem: Portemonnaie gestohlen, Transporter übersieht Pedelec-Fahrer, PKW kollidiert mit E-Scooter, Leer - Taschendiebstahl, Am 07.12.2026 entwendete eine bislang unbekannte.",
-   "kategorie": "Polizei & Feuerwehr",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "Polizei Leer/Emden",
-   "zeit": "2026-12-09T08:12:55+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Einsatz: Feuer in Kfz-Werkstatt in Uplengen",
-   "text": "Ausführlich steht es bei OZ online.",
-   "kategorie": "Nachrichten",
-   "ort": "Uplengen",
-   "wichtigkeit": 2,
-   "quelle": "OZ online",
-   "zeit": "2026-12-09T08:07:33+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Eröffnung im Januar: So plant Jysk den Umzug in Rhauderfehn",
-   "text": "Ausführlich steht es bei GA online.",
-   "kategorie": "Nachrichten",
-   "ort": "Rhauderfehn",
-   "wichtigkeit": 2,
-   "quelle": "GA online",
-   "zeit": "2026-12-09T08:03:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Gemeinderat Moormerland: CDU fühlt sich von SPD „belogen und betrogen“",
-   "text": "Ausführlich steht es bei GA online.",
-   "kategorie": "Nachrichten",
-   "ort": "Moormerland",
-   "wichtigkeit": 2,
-   "quelle": "GA online",
-   "zeit": "2026-12-09T07:02:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Weihnachten: Zwei Mütter bringen ein Wichteldorf nach Potshausen",
-   "text": "Ausführlich steht es bei GA online.",
-   "kategorie": "Veranstaltungen",
-   "ort": "Potshausen",
-   "wichtigkeit": 2,
-   "quelle": "GA online",
-   "zeit": "2026-12-09T06:56:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Verdächtiges Paket sorgt für Einsatz in Rhauderfehn",
-   "text": "Ausführlich steht es bei OZ online.",
-   "kategorie": "Nachrichten",
-   "ort": "Rhauderfehn",
-   "wichtigkeit": 2,
-   "quelle": "OZ online",
-   "zeit": "2026-12-09T05:37:09+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Digitalkurse für Senioren: Friesoythe meldet ausgebuchte Kurse für 2027",
-   "text": "Ausführlich steht es bei ad-hoc-news.de.",
-   "kategorie": "Nachrichten",
-   "ort": "Friesoythe",
-   "wichtigkeit": 2,
-   "quelle": "ad-hoc-news.de",
-   "zeit": "2026-12-08T17:18:33+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Papenburg, Niedersachsen: MS Marino sinkt nach Schiffskollision in Seeschleuse auf der Ems",
-   "text": "Ausführlich steht es bei BILD.",
-   "kategorie": "Nachrichten",
-   "ort": "Papenburg",
-   "wichtigkeit": 2,
-   "quelle": "BILD",
-   "zeit": "2026-12-08T16:49:18+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Havariertes Schiff verlässt Schleuse bei Papenburg",
-   "text": "Ausführlich steht es bei GN-Online.",
-   "kategorie": "Nachrichten",
-   "ort": "Papenburg",
-   "wichtigkeit": 2,
-   "quelle": "GN-Online",
-   "zeit": "2026-12-08T14:34:00+00:00",
    "video_id": null,
    "bild": null
   }
