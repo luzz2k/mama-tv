@@ -1,17 +1,61 @@
 {
- "erstellt": "2026-12-13T18:44:01.589020+00:00",
+ "erstellt": "2026-12-14T08:25:56.015418+00:00",
  "ort": "Ostrhauderfehn",
  "umkreis_km": 25,
- "ueberblick": "Es gibt 25 neue Meldungen aus Ostrhauderfehn und Umgebung: 9 allgemeine Nachrichten, 7 von Polizei und Feuerwehr, 5 über Veranstaltungen, 3 zum Verkehr und 1 zum Wetter. Am meisten wird berichtet aus Leer, Saterland und Papenburg. Mit den Pfeiltasten können Sie blättern.",
+ "ueberblick": "Es gibt 25 neue Meldungen aus Ostrhauderfehn und Umgebung: 8 allgemeine Nachrichten, 7 von Polizei und Feuerwehr, 6 zum Verkehr und 4 über Veranstaltungen. Am meisten wird berichtet aus Leer, Saterland und Papenburg. Mit den Pfeiltasten können Sie blättern.",
  "beitraege": [
   {
-   "titel": "Pedelec-Fahrer stirbt nach Verkehrsunfall in Saterland",
-   "text": "Ausführlich steht es bei Oldenburger Online Zeitung.",
+   "titel": "Straßenausbau in Rhauderfehn: Neuer Weg bis Rhauderwieke wird vor Weihnachten nicht fertig",
+   "text": "Ausführlich steht es bei GA online.",
+   "kategorie": "Verkehr",
+   "ort": "Rhauderfehn",
+   "wichtigkeit": 2,
+   "quelle": "GA online",
+   "zeit": "2026-12-14T08:03:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Papenburg: Dauerbaustelle mit Sperrung auf Lüchtenburg rechtse noch bis März 2027",
+   "text": "Ausführlich steht es bei News.de.",
+   "kategorie": "Verkehr",
+   "ort": "Papenburg",
+   "wichtigkeit": 2,
+   "quelle": "News.de",
+   "zeit": "2026-12-14T06:55:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "News, Niedersachsen, Regional: Pedelec-Fahrer stirbt nach Verkehrsunfall in Saterland - tixio",
+   "text": "Ausführlich steht es bei Nachrichten.",
    "kategorie": "Verkehr",
    "ort": "Saterland",
    "wichtigkeit": 2,
-   "quelle": "Oldenburger Online Zeitung",
-   "zeit": "2026-12-13T18:11:00+00:00",
+   "quelle": "Nachrichten",
+   "zeit": "2026-12-14T06:18:45+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Meyer Werft in Papenburg soll 2027 ans Busnetz – Mehrere Haltestellen geplant",
+   "text": "Ausführlich steht es bei noz.de.",
+   "kategorie": "Verkehr",
+   "ort": "Papenburg",
+   "wichtigkeit": 2,
+   "quelle": "noz.de",
+   "zeit": "2026-12-14T05:13:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Mit Bildern: Pfadfinder bringen das Friedenslicht auf den Wiehnachtsmarkt in Leer",
+   "text": "Ausführlich steht es bei GA online.",
+   "kategorie": "Nachrichten",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "GA online",
+   "zeit": "2026-12-13T18:48:47+00:00",
    "video_id": null,
    "bild": null
   },
@@ -28,12 +72,12 @@
   },
   {
    "titel": "Nach Unfall im Saterland - Pedelec-Fahrer (79) aus Barßel gestorben",
-   "text": "Ausführlich steht es bei GA online.",
+   "text": "Ausführlich steht es bei OZ online.",
    "kategorie": "Polizei & Feuerwehr",
    "ort": "Saterland",
    "wichtigkeit": 2,
-   "quelle": "GA online",
-   "zeit": "2026-12-13T17:15:13+00:00",
+   "quelle": "OZ online",
+   "zeit": "2026-12-13T17:20:10+00:00",
    "video_id": null,
    "bild": null
   },
@@ -82,13 +126,13 @@
    "bild": null
   },
   {
-   "titel": "Die Bilder des Tages aus Niedersachsen",
-   "text": "Schnee in Dannenberg und guter Blick aufs neue Schiff in Papenburg: Bilder von heute und den vergangenen Tagen.",
-   "kategorie": "Wetter",
-   "ort": "Papenburg",
+   "titel": "Leer stehende Fabrikhalle in Niesky abgebrannt",
+   "text": "Ausführlich steht es bei MDR.de.",
+   "kategorie": "Nachrichten",
+   "ort": "Leer",
    "wichtigkeit": 2,
-   "quelle": "NDR Oldenburg/Ostfriesland",
-   "zeit": "2026-12-13T16:05:25+00:00",
+   "quelle": "MDR.de",
+   "zeit": "2026-12-13T16:09:33+00:00",
    "video_id": null,
    "bild": null
   },
@@ -181,17 +225,6 @@
    "bild": null
   },
   {
-   "titel": "News, Niedersachsen, Regional: Schwerer Verkehrsunfall im Kreisverkehr in Saterland - tixio",
-   "text": "Ausführlich steht es bei Nachrichten.",
-   "kategorie": "Verkehr",
-   "ort": "Saterland",
-   "wichtigkeit": 2,
-   "quelle": "Nachrichten",
-   "zeit": "2026-12-13T07:30:42+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
    "titel": "Natur: Garten-Expertin aus Langholt - warum tote Bäume so wertvoll sind",
    "text": "Ausführlich steht es bei GA online.",
    "kategorie": "Nachrichten",
@@ -199,6 +232,17 @@
    "wichtigkeit": 2,
    "quelle": "GA online",
    "zeit": "2026-12-13T07:01:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Schwerer Verkehrsunfall im Kreisverkehr in Saterland",
+   "text": "Ausführlich steht es bei Oldenburger Online Zeitung.",
+   "kategorie": "Verkehr",
+   "ort": "Saterland",
+   "wichtigkeit": 2,
+   "quelle": "Oldenburger Online Zeitung",
+   "zeit": "2026-12-13T06:57:00+00:00",
    "video_id": null,
    "bild": null
   },
@@ -232,50 +276,6 @@
    "wichtigkeit": 2,
    "quelle": "Mastodon (bjoerngroenewold)",
    "zeit": "2026-12-13T05:11:13.408000+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Carnival Festivale verlässt die Meyer Werft in Papenburg",
-   "text": "Ausführlich steht es bei KarloBag.eu.",
-   "kategorie": "Veranstaltungen",
-   "ort": "Papenburg",
-   "wichtigkeit": 2,
-   "quelle": "KarloBag.eu",
-   "zeit": "2026-12-13T04:20:04+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Die Tischler-Innung Leer und die Tischler-Innung Kreis Wittmund fusionieren",
-   "text": "Ausführlich steht es bei noz.de.",
-   "kategorie": "Nachrichten",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "noz.de",
-   "zeit": "2026-12-12T17:22:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Seit drei Monaten liest jemand Ihre Mails mit. Dafür brauchte er nur eine Regel. Ein…",
-   "text": "Ausführlich steht es bei Mastodon (bjoerngroenewold).",
-   "kategorie": "Nachrichten",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "Mastodon (bjoerngroenewold)",
-   "zeit": "2026-12-12T16:11:43.451000+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Tagung: Einführungstagung für neue Kita-Mitarbeitende in Potshausen",
-   "text": "Ausführlich steht es bei GA online.",
-   "kategorie": "Nachrichten",
-   "ort": "Potshausen",
-   "wichtigkeit": 2,
-   "quelle": "GA online",
-   "zeit": "2026-12-12T14:17:00+00:00",
    "video_id": null,
    "bild": null
   }
