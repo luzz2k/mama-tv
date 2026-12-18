@@ -1,9 +1,152 @@
 {
- "erstellt": "2026-12-18T10:14:29.892492+00:00",
+ "erstellt": "2026-12-18T17:57:50.895713+00:00",
  "ort": "Ostrhauderfehn",
  "umkreis_km": 25,
- "ueberblick": "Es gibt 25 neue Meldungen aus Ostrhauderfehn und Umgebung: 16 allgemeine Nachrichten, 4 über Veranstaltungen, 3 von Polizei und Feuerwehr und 2 zum Verkehr. Am meisten wird berichtet aus Papenburg, Leer und Friesoythe. Mit den Pfeiltasten können Sie blättern.",
+ "ueberblick": "Es gibt 25 neue Meldungen aus Ostrhauderfehn und Umgebung: 11 allgemeine Nachrichten, 7 von Polizei und Feuerwehr, 4 über Veranstaltungen, 2 zum Wetter und 1 zum Verkehr. Am meisten wird berichtet aus Papenburg, Leer und Rhauderfehn. Mit den Pfeiltasten können Sie blättern.",
  "beitraege": [
+  {
+   "titel": "Verlust: 51.000 Euro weg - Rentner aus Rhauderfehn berichtet von Liebesbetrug",
+   "text": "Ausführlich steht es bei GA online.",
+   "kategorie": "Nachrichten",
+   "ort": "Rhauderfehn",
+   "wichtigkeit": 2,
+   "quelle": "GA online",
+   "zeit": "2026-12-18T16:56:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Streit um Finanzen droht: Landkreis Leer will mehr Geld von Städten und Gemeinden",
+   "text": "Ausführlich steht es bei OZ online.",
+   "kategorie": "Nachrichten",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "OZ online",
+   "zeit": "2026-12-18T16:02:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Brand in Hadamar: Leer stehendes Haus in der Brückvorstadt unbewohnbar",
+   "text": "Ausführlich steht es bei Mittelhessen.",
+   "kategorie": "Polizei & Feuerwehr",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "Mittelhessen",
+   "zeit": "2026-12-18T15:30:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Ebkenssche Mühle: Angehende freiwillige Müller lernen Wetterkunde in Barßel",
+   "text": "Ausführlich steht es bei GA online.",
+   "kategorie": "Wetter",
+   "ort": "Barßel",
+   "wichtigkeit": 2,
+   "quelle": "GA online",
+   "zeit": "2026-12-18T15:03:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Friesoythe und Neuland: Diese Weihnachtsmärkte locken am vierten Advent",
+   "text": "Ausführlich steht es bei OM Online.",
+   "kategorie": "Veranstaltungen",
+   "ort": "Friesoythe",
+   "wichtigkeit": 2,
+   "quelle": "OM Online",
+   "zeit": "2026-12-18T14:33:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Gastronomie: Aus „La Luna“ wird „Spice“ - jetzt libanesische Küche in Papenburg",
+   "text": "Ausführlich steht es bei GA online.",
+   "kategorie": "Nachrichten",
+   "ort": "Papenburg",
+   "wichtigkeit": 2,
+   "quelle": "GA online",
+   "zeit": "2026-12-18T13:03:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Prozess in Leer: Diebstahl aus C-Box in Bingum - junge Frau vor Gericht",
+   "text": "Ausführlich steht es bei OZ online.",
+   "kategorie": "Polizei & Feuerwehr",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "OZ online",
+   "zeit": "2026-12-18T11:58:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Tödlicher Unfall in Emstek - Mann aus Raum Papenburg festgenommen",
+   "text": "Ausführlich steht es bei OZ online.",
+   "kategorie": "Polizei & Feuerwehr",
+   "ort": "Papenburg",
+   "wichtigkeit": 2,
+   "quelle": "OZ online",
+   "zeit": "2026-12-18T11:55:30+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Polizei sucht Zeugen: Tödlicher Verkehrsunfall in Emstek - Mann aus dem Raum Papenburg verhaftet",
+   "text": "Ausführlich steht es bei OZ online.",
+   "kategorie": "Polizei & Feuerwehr",
+   "ort": "Papenburg",
+   "wichtigkeit": 2,
+   "quelle": "OZ online",
+   "zeit": "2026-12-18T11:45:27+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Advent im Ammerland: Trecker-Lichterfahrt in Apen lockt viele Zuschauer an die Strecke",
+   "text": "Ausführlich steht es bei GA online.",
+   "kategorie": "Veranstaltungen",
+   "ort": "Apen",
+   "wichtigkeit": 2,
+   "quelle": "GA online",
+   "zeit": "2026-12-18T11:29:56+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Schiff „Marino“ geht nach Zusammenstoß bei Papenburg in die Werft: Das sagt der Kapitän",
+   "text": "Ausführlich steht es bei noz.de.",
+   "kategorie": "Nachrichten",
+   "ort": "Papenburg",
+   "wichtigkeit": 2,
+   "quelle": "noz.de",
+   "zeit": "2026-12-18T11:20:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Rhauderfehn: 3. Südwieke bald wieder befahrbar",
+   "text": "Ausführlich steht es bei GA online.",
+   "kategorie": "Nachrichten",
+   "ort": "Rhauderfehn",
+   "wichtigkeit": 2,
+   "quelle": "GA online",
+   "zeit": "2026-12-18T11:01:24+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "88-jähriger Mann aus Leer verliert Geldsumme in vierstelliger Höhe",
+   "text": "Ausführlich steht es bei noz.de.",
+   "kategorie": "Nachrichten",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "noz.de",
+   "zeit": "2026-12-18T10:25:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
   {
    "titel": "Papenburg: Kabelbrand in Gartenbaubetrieb",
    "text": "Ausführlich steht es bei Gabot.de.",
@@ -11,7 +154,18 @@
    "ort": "Papenburg",
    "wichtigkeit": 2,
    "quelle": "Gabot.de",
-   "zeit": "2026-12-18T10:07:30+00:00",
+   "zeit": "2026-12-18T10:07:25+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Polizeibericht: Anlagebetrug",
+   "text": "Außerdem: Straßenverkehrsgefährdung, Fahren unter Alkoholeinfluss, Verkehrsunfälle mit verletzten Personen, Diebstahl aus LKW, Seniorenpaar wurden Opfer eines Schockanrufes.",
+   "kategorie": "Polizei & Feuerwehr",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "Polizei Leer/Emden",
+   "zeit": "2026-12-18T10:05:08+00:00",
    "video_id": null,
    "bild": null
   },
@@ -23,17 +177,6 @@
    "wichtigkeit": 2,
    "quelle": "GA online",
    "zeit": "2026-12-18T09:54:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Friesoythe: Einbruch in Werkstatt in Markhausen",
-   "text": "Ausführlich steht es bei Newsflash24.",
-   "kategorie": "Polizei & Feuerwehr",
-   "ort": "Friesoythe",
-   "wichtigkeit": 2,
-   "quelle": "Newsflash24",
-   "zeit": "2026-12-18T09:48:00+00:00",
    "video_id": null,
    "bild": null
   },
@@ -104,6 +247,17 @@
    "bild": null
   },
   {
+   "titel": "Wetter Ostrhauderfehn morgen: stündliche Vorhersage",
+   "text": "Ausführlich steht es bei wetter.net.",
+   "kategorie": "Wetter",
+   "ort": "Ostrhauderfehn",
+   "wichtigkeit": 2,
+   "quelle": "wetter.net",
+   "zeit": "2026-12-18T05:31:34+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
    "titel": "Krematorium in Sustrum-Moor genehmigt: Was das für Papenburg bedeutet",
    "text": "Ausführlich steht es bei noz.de.",
    "kategorie": "Nachrichten",
@@ -122,160 +276,6 @@
    "wichtigkeit": 2,
    "quelle": "GA online",
    "zeit": "2026-12-18T05:02:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Nach Schiffskollision bei Papenburg: So ist der Stand der Ermittlungen",
-   "text": "Ausführlich steht es bei GN-Online.",
-   "kategorie": "Nachrichten",
-   "ort": "Papenburg",
-   "wichtigkeit": 2,
-   "quelle": "GN-Online",
-   "zeit": "2026-12-18T04:30:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "VDG-Wintertagung 2027 in Papenburg: „Kurs halten. Zukunft gestalten.“",
-   "text": "Ausführlich steht es bei baumarktmanager.de.",
-   "kategorie": "Nachrichten",
-   "ort": "Papenburg",
-   "wichtigkeit": 2,
-   "quelle": "baumarktmanager.de",
-   "zeit": "2026-12-18T00:00:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Blick ins Archiv: So sah Leer in den 1990er Jahren in der Adventszeit aus",
-   "text": "Ausführlich steht es bei GA online.",
-   "kategorie": "Veranstaltungen",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "GA online",
-   "zeit": "2026-12-17T17:56:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Enova startet neuen Anlauf für Windpark in Uplengen",
-   "text": "Ausführlich steht es bei noz.de.",
-   "kategorie": "Nachrichten",
-   "ort": "Uplengen",
-   "wichtigkeit": 2,
-   "quelle": "noz.de",
-   "zeit": "2026-12-17T16:07:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Mit der „Nachtschicht“ bekommt Friesoythe eine neue Disco",
-   "text": "Ausführlich steht es bei OM Online.",
-   "kategorie": "Nachrichten",
-   "ort": "Friesoythe",
-   "wichtigkeit": 2,
-   "quelle": "OM Online",
-   "zeit": "2026-12-17T15:39:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Diese beiden SPD-Mitglieder aus dem Kreis Leer wollen in den Landtag",
-   "text": "Ausführlich steht es bei noz.de.",
-   "kategorie": "Nachrichten",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "noz.de",
-   "zeit": "2026-12-17T15:38:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Müllsäcke im Landkreis Leer werden teurer",
-   "text": "Ausführlich steht es bei noz.de.",
-   "kategorie": "Nachrichten",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "noz.de",
-   "zeit": "2026-12-17T14:37:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Oliver Pocher bei McDonald’s in Papenburg: Die besten Bilder der Wiedereröffnung",
-   "text": "Ausführlich steht es bei noz.de.",
-   "kategorie": "Nachrichten",
-   "ort": "Papenburg",
-   "wichtigkeit": 2,
-   "quelle": "noz.de",
-   "zeit": "2026-12-17T14:23:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Geschwindigkeit im Verkehr: Die Stadt Leer hat einen neuen Blitzer",
-   "text": "Ausführlich steht es bei GA online.",
-   "kategorie": "Verkehr",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "GA online",
-   "zeit": "2026-12-17T14:02:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Liebesschlösser in Rhauderfehn: Beratungsbedarf für Hochzeitsherz",
-   "text": "Ausführlich steht es bei GA online.",
-   "kategorie": "Nachrichten",
-   "ort": "Rhauderfehn",
-   "wichtigkeit": 2,
-   "quelle": "GA online",
-   "zeit": "2026-12-17T12:55:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Advent: Lichterfahrt in Westoverledingen - Klage gegen Landkreis-Auflagen",
-   "text": "Ausführlich steht es bei OZ online.",
-   "kategorie": "Veranstaltungen",
-   "ort": "Westoverledingen",
-   "wichtigkeit": 2,
-   "quelle": "OZ online",
-   "zeit": "2026-12-17T12:01:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Papenburg: Warum der Stadtrat das Sitzungsgeld erhöht",
-   "text": "Ausführlich steht es bei noz.de.",
-   "kategorie": "Nachrichten",
-   "ort": "Papenburg",
-   "wichtigkeit": 2,
-   "quelle": "noz.de",
-   "zeit": "2026-12-17T11:32:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Aus Kostengründen: Bewegungsbad im Gesundheitszentrum Barßel schließt",
-   "text": "Ausführlich steht es bei GA online.",
-   "kategorie": "Nachrichten",
-   "ort": "Barßel",
-   "wichtigkeit": 2,
-   "quelle": "GA online",
-   "zeit": "2026-12-17T11:03:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Papenburg/Völlen: So geht es dem „Marino“-Kapitän nach der Ems-Havarie",
-   "text": "Ausführlich steht es bei GA online.",
-   "kategorie": "Nachrichten",
-   "ort": "Papenburg",
-   "wichtigkeit": 2,
-   "quelle": "GA online",
-   "zeit": "2026-12-17T09:52:34+00:00",
    "video_id": null,
    "bild": null
   }
