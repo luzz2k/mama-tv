@@ -1,8 +1,8 @@
 {
- "erstellt": "2026-12-18T17:57:50.895713+00:00",
+ "erstellt": "2026-12-18T22:35:23.643357+00:00",
  "ort": "Ostrhauderfehn",
  "umkreis_km": 25,
- "ueberblick": "Es gibt 25 neue Meldungen aus Ostrhauderfehn und Umgebung: 11 allgemeine Nachrichten, 7 von Polizei und Feuerwehr, 4 über Veranstaltungen, 2 zum Wetter und 1 zum Verkehr. Am meisten wird berichtet aus Papenburg, Leer und Rhauderfehn. Mit den Pfeiltasten können Sie blättern.",
+ "ueberblick": "Es gibt 25 neue Meldungen aus Ostrhauderfehn und Umgebung: 11 allgemeine Nachrichten, 7 von Polizei und Feuerwehr, 3 über Veranstaltungen, 2 zum Wetter, 1 aus Vereinen und Sport und 1 zum Verkehr. Am meisten wird berichtet aus Papenburg, Leer und Friesoythe. Mit den Pfeiltasten können Sie blättern.",
  "beitraege": [
   {
    "titel": "Verlust: 51.000 Euro weg - Rentner aus Rhauderfehn berichtet von Liebesbetrug",
@@ -17,12 +17,23 @@
   },
   {
    "titel": "Streit um Finanzen droht: Landkreis Leer will mehr Geld von Städten und Gemeinden",
-   "text": "Ausführlich steht es bei OZ online.",
+   "text": "Ausführlich steht es bei GA online.",
    "kategorie": "Nachrichten",
    "ort": "Leer",
    "wichtigkeit": 2,
-   "quelle": "OZ online",
+   "quelle": "GA online",
    "zeit": "2026-12-18T16:02:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Im Mai bei Autohaus entwendet: Gestohlener Mercedes-Sportwagen aus Friesoythe bleibt weiter unauffindbar",
+   "text": "Ausführlich steht es bei OM Online.",
+   "kategorie": "Vereine & Sport",
+   "ort": "Friesoythe",
+   "wichtigkeit": 2,
+   "quelle": "OM Online",
+   "zeit": "2026-12-18T15:32:00+00:00",
    "video_id": null,
    "bild": null
   },
@@ -93,17 +104,6 @@
    "bild": null
   },
   {
-   "titel": "Polizei sucht Zeugen: Tödlicher Verkehrsunfall in Emstek - Mann aus dem Raum Papenburg verhaftet",
-   "text": "Ausführlich steht es bei OZ online.",
-   "kategorie": "Polizei & Feuerwehr",
-   "ort": "Papenburg",
-   "wichtigkeit": 2,
-   "quelle": "OZ online",
-   "zeit": "2026-12-18T11:45:27+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
    "titel": "Advent im Ammerland: Trecker-Lichterfahrt in Apen lockt viele Zuschauer an die Strecke",
    "text": "Ausführlich steht es bei GA online.",
    "kategorie": "Veranstaltungen",
@@ -133,6 +133,17 @@
    "wichtigkeit": 2,
    "quelle": "GA online",
    "zeit": "2026-12-18T11:01:24+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Moormerland: Coca-Cola-Truck in Ostfriesland - Infos zum großen Finale auf einen Blick",
+   "text": "Ausführlich steht es bei OZ online.",
+   "kategorie": "Nachrichten",
+   "ort": "Moormerland",
+   "wichtigkeit": 2,
+   "quelle": "OZ online",
+   "zeit": "2026-12-18T11:01:00+00:00",
    "video_id": null,
    "bild": null
   },
@@ -181,6 +192,17 @@
    "bild": null
   },
   {
+   "titel": "Friesoythe: Einbruch in Werkstatt in Markhausen",
+   "text": "Ausführlich steht es bei Newsflash24.",
+   "kategorie": "Polizei & Feuerwehr",
+   "ort": "Friesoythe",
+   "wichtigkeit": 2,
+   "quelle": "Newsflash24",
+   "zeit": "2026-12-18T09:48:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
    "titel": "Pressemeldungen für den Nordkreis Cloppenburg",
    "text": "Friesoythe / Markhausen - Einbruch in Werkstatt Im Zeitraum von Mittwoch, den 16.12.2026 (17:30 Uhr) bis Donnerstag, den 17.12.2026 (07:15 Uhr), verschafften sich unbekannte Täter gewaltsam über ein Fenster Zutritt zu ...",
    "kategorie": "Polizei & Feuerwehr",
@@ -225,17 +247,6 @@
    "bild": null
   },
   {
-   "titel": "Wie stark ist Clankriminalität im Landkreis Leer verbreitet?",
-   "text": "Ausführlich steht es bei noz.de.",
-   "kategorie": "Nachrichten",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "noz.de",
-   "zeit": "2026-12-18T07:18:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
    "titel": "Parken: Verwirrende Schilder? Beschwerden nach Abschleppen in Leer",
    "text": "Ausführlich steht es bei GA online.",
    "kategorie": "Nachrichten",
@@ -265,17 +276,6 @@
    "wichtigkeit": 2,
    "quelle": "noz.de",
    "zeit": "2026-12-18T05:17:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Korso: Lichterfahrt von Ihrhove nach Papenburg - Strecke steht fest",
-   "text": "Ausführlich steht es bei GA online.",
-   "kategorie": "Veranstaltungen",
-   "ort": "Papenburg",
-   "wichtigkeit": 2,
-   "quelle": "GA online",
-   "zeit": "2026-12-18T05:02:00+00:00",
    "video_id": null,
    "bild": null
   }
