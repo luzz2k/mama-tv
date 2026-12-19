@@ -1,9 +1,75 @@
 {
- "erstellt": "2026-12-18T22:35:23.643357+00:00",
+ "erstellt": "2026-12-19T09:47:46.610473+00:00",
  "ort": "Ostrhauderfehn",
  "umkreis_km": 25,
- "ueberblick": "Es gibt 25 neue Meldungen aus Ostrhauderfehn und Umgebung: 11 allgemeine Nachrichten, 7 von Polizei und Feuerwehr, 3 über Veranstaltungen, 2 zum Wetter, 1 aus Vereinen und Sport und 1 zum Verkehr. Am meisten wird berichtet aus Papenburg, Leer und Friesoythe. Mit den Pfeiltasten können Sie blättern.",
+ "ueberblick": "Es gibt 25 neue Meldungen aus Ostrhauderfehn und Umgebung: 9 von Polizei und Feuerwehr, 8 allgemeine Nachrichten, 4 über Veranstaltungen, 2 zum Wetter, 1 aus Vereinen und Sport und 1 zum Verkehr. Am meisten wird berichtet aus Leer, Papenburg und Friesoythe. Mit den Pfeiltasten können Sie blättern.",
  "beitraege": [
+  {
+   "titel": "Toter auf Tankstelleneinfahrt: Polizei nimmt Mann aus Raum Papenburg fest",
+   "text": "Ausführlich steht es bei noz.de.",
+   "kategorie": "Polizei & Feuerwehr",
+   "ort": "Papenburg",
+   "wichtigkeit": 2,
+   "quelle": "noz.de",
+   "zeit": "2026-12-19T09:19:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Betrugsmasche: Schockanruf in Leer - Unbekannter fordert bis zu 85.000 Euro",
+   "text": "Ausführlich steht es bei OZ online.",
+   "kategorie": "Polizei & Feuerwehr",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "OZ online",
+   "zeit": "2026-12-19T07:53:59+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Körperverletzung auf Weihnachtsmarkt in Leer",
+   "text": "Ausführlich steht es bei Newsflash24.",
+   "kategorie": "Veranstaltungen",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "Newsflash24",
+   "zeit": "2026-12-19T07:42:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Neue Folge von „Friesland“: Weihnachten mit Hindernissen in Leer",
+   "text": "Ausführlich steht es bei hitchecker.",
+   "kategorie": "Veranstaltungen",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "hitchecker",
+   "zeit": "2026-12-19T07:39:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Polizeibericht: Körperverletzung",
+   "text": "Außerdem: versuchter Betrug, Fahren unter Drogeneifluss und ohne Fahrerlaubnis, Verkehrsunfall, Zeugen gesucht, Leer - Körperverletzung.",
+   "kategorie": "Polizei & Feuerwehr",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "Polizei Leer/Emden",
+   "zeit": "2026-12-19T07:09:52+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Wetter Filsum 14 Tage: Trend für zwei Wochen",
+   "text": "Ausführlich steht es bei wetter.net.",
+   "kategorie": "Wetter",
+   "ort": "Filsum",
+   "wichtigkeit": 2,
+   "quelle": "wetter.net",
+   "zeit": "2026-12-19T05:15:38+00:00",
+   "video_id": null,
+   "bild": null
+  },
   {
    "titel": "Verlust: 51.000 Euro weg - Rentner aus Rhauderfehn berichtet von Liebesbetrug",
    "text": "Ausführlich steht es bei GA online.",
@@ -83,11 +149,11 @@
   },
   {
    "titel": "Prozess in Leer: Diebstahl aus C-Box in Bingum - junge Frau vor Gericht",
-   "text": "Ausführlich steht es bei OZ online.",
+   "text": "Ausführlich steht es bei GA online.",
    "kategorie": "Polizei & Feuerwehr",
    "ort": "Leer",
    "wichtigkeit": 2,
-   "quelle": "OZ online",
+   "quelle": "GA online",
    "zeit": "2026-12-18T11:58:00+00:00",
    "video_id": null,
    "bild": null
@@ -148,17 +214,6 @@
    "bild": null
   },
   {
-   "titel": "88-jähriger Mann aus Leer verliert Geldsumme in vierstelliger Höhe",
-   "text": "Ausführlich steht es bei noz.de.",
-   "kategorie": "Nachrichten",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "noz.de",
-   "zeit": "2026-12-18T10:25:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
    "titel": "Papenburg: Kabelbrand in Gartenbaubetrieb",
    "text": "Ausführlich steht es bei Gabot.de.",
    "kategorie": "Nachrichten",
@@ -166,17 +221,6 @@
    "wichtigkeit": 2,
    "quelle": "Gabot.de",
    "zeit": "2026-12-18T10:07:25+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Polizeibericht: Anlagebetrug",
-   "text": "Außerdem: Straßenverkehrsgefährdung, Fahren unter Alkoholeinfluss, Verkehrsunfälle mit verletzten Personen, Diebstahl aus LKW, Seniorenpaar wurden Opfer eines Schockanrufes.",
-   "kategorie": "Polizei & Feuerwehr",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "Polizei Leer/Emden",
-   "zeit": "2026-12-18T10:05:08+00:00",
    "video_id": null,
    "bild": null
   },
@@ -214,24 +258,13 @@
    "bild": null
   },
   {
-   "titel": "Polizei-News Papenburg, 18.12.26: Einbruch in Einfamilienhaus",
-   "text": "Ausführlich steht es bei News.de.",
+   "titel": "Papenburg - Einbruch in Einfamilienhaus",
+   "text": "Bislang unbekannte Täter sind zwischen Mittwoch (16.12.2026), 11 Uhr, und Donnerstag (17.12.2026), 17:30 Uhr, in ein Einfamilienhaus an der Straße \"Trillkeboom\" in Papenburg eingebrochen. Die Täter verschafften sich gewaltsam ...",
    "kategorie": "Polizei & Feuerwehr",
    "ort": "Papenburg",
    "wichtigkeit": 2,
-   "quelle": "News.de",
-   "zeit": "2026-12-18T08:48:01+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Philipp Poisel kommt mit Adventskonzert 2027 nach Papenburg",
-   "text": "Ausführlich steht es bei noz.de.",
-   "kategorie": "Veranstaltungen",
-   "ort": "Papenburg",
-   "wichtigkeit": 2,
-   "quelle": "noz.de",
-   "zeit": "2026-12-18T08:36:00+00:00",
+   "quelle": "Polizei Emsland",
+   "zeit": "2026-12-18T08:09:06+00:00",
    "video_id": null,
    "bild": null
   },
@@ -243,39 +276,6 @@
    "wichtigkeit": 2,
    "quelle": "GA online",
    "zeit": "2026-12-18T08:05:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Parken: Verwirrende Schilder? Beschwerden nach Abschleppen in Leer",
-   "text": "Ausführlich steht es bei GA online.",
-   "kategorie": "Nachrichten",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "GA online",
-   "zeit": "2026-12-18T07:02:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Wetter Ostrhauderfehn morgen: stündliche Vorhersage",
-   "text": "Ausführlich steht es bei wetter.net.",
-   "kategorie": "Wetter",
-   "ort": "Ostrhauderfehn",
-   "wichtigkeit": 2,
-   "quelle": "wetter.net",
-   "zeit": "2026-12-18T05:31:34+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Krematorium in Sustrum-Moor genehmigt: Was das für Papenburg bedeutet",
-   "text": "Ausführlich steht es bei noz.de.",
-   "kategorie": "Nachrichten",
-   "ort": "Papenburg",
-   "wichtigkeit": 2,
-   "quelle": "noz.de",
-   "zeit": "2026-12-18T05:17:00+00:00",
    "video_id": null,
    "bild": null
   }
