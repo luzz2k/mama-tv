@@ -1,8 +1,8 @@
 {
- "erstellt": "2026-12-19T15:17:59.725451+00:00",
+ "erstellt": "2026-12-19T19:27:55.001990+00:00",
  "ort": "Ostrhauderfehn",
  "umkreis_km": 25,
- "ueberblick": "Es gibt 25 neue Meldungen aus Ostrhauderfehn und Umgebung: 8 allgemeine Nachrichten, 8 von Polizei und Feuerwehr, 5 über Veranstaltungen, 3 zum Wetter und 1 zum Verkehr. Am meisten wird berichtet aus Leer, Friesoythe und Papenburg. Mit den Pfeiltasten können Sie blättern.",
+ "ueberblick": "Es gibt 25 neue Meldungen aus Ostrhauderfehn und Umgebung: 8 von Polizei und Feuerwehr, 7 allgemeine Nachrichten, 6 über Veranstaltungen, 3 zum Wetter und 1 zum Verkehr. Am meisten wird berichtet aus Leer, Friesoythe und Papenburg. Mit den Pfeiltasten können Sie blättern.",
  "beitraege": [
   {
    "titel": "Spende: 35.000 Euro für kleine Trauernde in Rhauderfehn",
@@ -236,6 +236,17 @@
    "bild": null
   },
   {
+   "titel": "Tourismuszentrale Leer ist zwischen Weihnachten und Neujahr geschlossen",
+   "text": "Ausführlich steht es bei Presse-Service.",
+   "kategorie": "Veranstaltungen",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "Presse-Service",
+   "zeit": "2026-12-18T12:41:05+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
    "titel": "Prozess in Leer: Diebstahl aus C-Box in Bingum - junge Frau vor Gericht",
    "text": "Ausführlich steht es bei GA online.",
    "kategorie": "Polizei & Feuerwehr",
@@ -265,17 +276,6 @@
    "wichtigkeit": 2,
    "quelle": "GA online",
    "zeit": "2026-12-18T11:29:56+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Schiff „Marino“ geht nach Zusammenstoß bei Papenburg in die Werft: Das sagt der Kapitän",
-   "text": "Ausführlich steht es bei noz.de.",
-   "kategorie": "Nachrichten",
-   "ort": "Papenburg",
-   "wichtigkeit": 2,
-   "quelle": "noz.de",
-   "zeit": "2026-12-18T11:20:00+00:00",
    "video_id": null,
    "bild": null
   }
