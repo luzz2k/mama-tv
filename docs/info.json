@@ -1,9 +1,108 @@
 {
- "erstellt": "2026-12-23T19:25:37.801540+00:00",
+ "erstellt": "2026-12-24T11:06:49.546113+00:00",
  "ort": "Ostrhauderfehn",
  "umkreis_km": 25,
- "ueberblick": "Es gibt 25 neue Meldungen aus Ostrhauderfehn und Umgebung: 13 allgemeine Nachrichten, 9 über Veranstaltungen und 3 von Polizei und Feuerwehr. Am meisten wird berichtet aus Leer, Rhauderfehn und Friesoythe. Mit den Pfeiltasten können Sie blättern.",
+ "ueberblick": "Es gibt 25 neue Meldungen aus Ostrhauderfehn und Umgebung: 16 allgemeine Nachrichten, 6 über Veranstaltungen und 3 von Polizei und Feuerwehr. Am meisten wird berichtet aus Leer, Burlage und Rhauderfehn. Mit den Pfeiltasten können Sie blättern.",
  "beitraege": [
+  {
+   "titel": "Der Chef will Gutscheinkarten. Sofort. Ihr Chef kauft keine Gutscheine. Eile plus…",
+   "text": "Ausführlich steht es bei Mastodon (bjoerngroenewold).",
+   "kategorie": "Polizei & Feuerwehr",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "Mastodon (bjoerngroenewold)",
+   "zeit": "2026-12-24T10:10:34.146000+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Projekte: Die Innenstadt von Leer attraktiv halten - Land gibt Geld",
+   "text": "Ausführlich steht es bei OZ online.",
+   "kategorie": "Nachrichten",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "OZ online",
+   "zeit": "2026-12-24T10:02:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Auszeichnung: Kolpingjugend aus Bockhorst, Burlage und Klostermoor geehrt",
+   "text": "Ausführlich steht es bei GA online.",
+   "kategorie": "Nachrichten",
+   "ort": "Burlage",
+   "wichtigkeit": 2,
+   "quelle": "GA online",
+   "zeit": "2026-12-24T09:58:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Streit an Fastfood-Restaurant in Leer eskaliert: Auricher außer Rand und Band",
+   "text": "Ausführlich steht es bei noz.de.",
+   "kategorie": "Nachrichten",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "noz.de",
+   "zeit": "2026-12-24T08:34:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Mann soll in Leer Person gewürgt und Polizisten bespuckt haben",
+   "text": "Ausführlich steht es bei GA online.",
+   "kategorie": "Nachrichten",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "GA online",
+   "zeit": "2026-12-24T07:56:59+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Polizeiinspektion Leer/Emden: Widerstand nach Körperverletzung in Leer",
+   "text": "Ausführlich steht es bei Newsflash24.",
+   "kategorie": "Polizei & Feuerwehr",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "Newsflash24",
+   "zeit": "2026-12-24T07:42:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Johannesstift Papenburg: Wie 100 Geschenktüten zeigen sollen, dass niemand vergessen wird",
+   "text": "Ausführlich steht es bei noz.de.",
+   "kategorie": "Nachrichten",
+   "ort": "Papenburg",
+   "wichtigkeit": 2,
+   "quelle": "noz.de",
+   "zeit": "2026-12-24T07:21:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Pressemeldung der Polizeiinspektion Leer/Emden für Donnerstag, den 24.12.2026",
+   "text": "++ Körperverletzung und Widerstand gegen Polizeibeamte ++ Einbruchdiebstahl ++ Leer - Körperverletzung und Widerstand gegen Polizeibeamte Am frühen Morgen des 24. Dezember 2026, gegen 04:00 Uhr, kam es in ...",
+   "kategorie": "Polizei & Feuerwehr",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "Polizei Leer/Emden",
+   "zeit": "2026-12-24T07:09:45+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Kita-Planung im Kreis Leer: Warum freie Plätze und Engpässe kein Widerspruch sind",
+   "text": "Ausführlich steht es bei GA online.",
+   "kategorie": "Nachrichten",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "GA online",
+   "zeit": "2026-12-24T07:03:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
   {
    "titel": "Weihnachten in Rhauderfehn: Schwibbogen vereint Nachbarn der 2. Südwieke",
    "text": "Ausführlich steht es bei GA online.",
@@ -28,17 +127,17 @@
   },
   {
    "titel": "Weihnachten: Diese Weihnachtstraditionen pflegen Familien im Landkreis Leer",
-   "text": "Ausführlich steht es bei OZ online.",
+   "text": "Ausführlich steht es bei GA online.",
    "kategorie": "Veranstaltungen",
    "ort": "Leer",
    "wichtigkeit": 2,
-   "quelle": "OZ online",
+   "quelle": "GA online",
    "zeit": "2026-12-23T14:57:00+00:00",
    "video_id": null,
    "bild": null
   },
   {
-   "titel": "Aktion: Schüler aus Rhauderfehn bringen Weihnachtsgrüße ins Sonnenhaus Idafehn",
+   "titel": "Aktion in Rhauderfehn: Schüler bringen Weihnachtsgrüße ins Sonnenhaus Idafehn",
    "text": "Ausführlich steht es bei GA online.",
    "kategorie": "Veranstaltungen",
    "ort": "Rhauderfehn",
@@ -82,17 +181,6 @@
    "bild": null
   },
   {
-   "titel": "Polizei-News Osnabrück/Lingen/Nordhorn/Leer/Aurich/Wittmund, 23.12.26: Polizei zieht positive Bilanz nach Kontrollwoche",
-   "text": "Ausführlich steht es bei News.de.",
-   "kategorie": "Polizei & Feuerwehr",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "News.de",
-   "zeit": "2026-12-23T11:51:02+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
    "titel": "Ostrhauderfehn: Bis zu 139 Euro pro Batterie - Wreesmann zeigt Feuerwerk",
    "text": "Ausführlich steht es bei GA online.",
    "kategorie": "Nachrichten",
@@ -122,28 +210,6 @@
    "wichtigkeit": 2,
    "quelle": "GA online",
    "zeit": "2026-12-23T06:58:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Polizeibericht: Verkehrsunfall auf A31",
-   "text": "Außerdem: Brände in Emden und Neukamperfehn, + Bunde - Verkehrsunfall auf der A31 mit einer leicht verletzten Person + Am Dienstag, den 22.12.2026, kam es gegen 15:00 Uhr zu einem.",
-   "kategorie": "Polizei & Feuerwehr",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "Polizei Leer/Emden",
-   "zeit": "2026-12-23T06:19:30+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Mit „Stille Nacht, heilige Nacht“ an der Waage in Leer auf Weihnachten eingestimmt",
-   "text": "Ausführlich steht es bei noz.de.",
-   "kategorie": "Veranstaltungen",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "noz.de",
-   "zeit": "2026-12-23T01:14:57+00:00",
    "video_id": null,
    "bild": null
   },
@@ -182,11 +248,11 @@
   },
   {
    "titel": "Gemeinsam backen: Darum besuchen Kinder regelmäßig das Seniorenzentrum Detern",
-   "text": "Ausführlich steht es bei GA online.",
+   "text": "Ausführlich steht es bei OZ online.",
    "kategorie": "Nachrichten",
    "ort": "Detern",
    "wichtigkeit": 2,
-   "quelle": "GA online",
+   "quelle": "OZ online",
    "zeit": "2026-12-22T16:52:00+00:00",
    "video_id": null,
    "bild": null
@@ -210,72 +276,6 @@
    "wichtigkeit": 2,
    "quelle": "OM Online",
    "zeit": "2026-12-22T16:04:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Vierter Advent: Weihnachtliche Pferdeparade zog durch Ostrhauderfehn",
-   "text": "Ausführlich steht es bei GA online.",
-   "kategorie": "Veranstaltungen",
-   "ort": "Ostrhauderfehn",
-   "wichtigkeit": 2,
-   "quelle": "GA online",
-   "zeit": "2026-12-22T14:03:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Die Mail ging an Thomas. An den falschen Thomas. Alte Vorschläge löschen, Senden um eine…",
-   "text": "Ausführlich steht es bei Mastodon (bjoerngroenewold).",
-   "kategorie": "Nachrichten",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "Mastodon (bjoerngroenewold)",
-   "zeit": "2026-12-22T13:11:02.790000+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Mit Stunt: Die Neue aus Leer - „Friesland“-Weihnachtsfolge bald im TV",
-   "text": "Ausführlich steht es bei OZ online.",
-   "kategorie": "Veranstaltungen",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "OZ online",
-   "zeit": "2026-12-22T12:03:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Kinder backen mit Senioren in Detern Wurstmaschinenkekse",
-   "text": "Ausführlich steht es bei Borkumer Zeitung.",
-   "kategorie": "Nachrichten",
-   "ort": "Detern",
-   "wichtigkeit": 2,
-   "quelle": "Borkumer Zeitung",
-   "zeit": "2026-12-22T11:54:07+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Einzelmeldung für den Bereich Cloppenburg und den Südkreis",
-   "text": "Löningen - Unfall beim Abbiegen / Zwei Personen leicht verletzt Am Dienstag, den 22.12.2026, befuhr ein 62-jähriger Transporter-Fahrer aus Friesoythe gegen 10:25 Uhr die Straße Mühlenbachtal in Fahrtrichtung B 213. Im ...",
-   "kategorie": "Polizei & Feuerwehr",
-   "ort": "Friesoythe",
-   "wichtigkeit": 2,
-   "quelle": "Polizei Cloppenburg",
-   "zeit": "2026-12-22T10:59:24+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Friesoythe: Auto kollidiert mit Schutzplanken",
-   "text": "Ausführlich steht es bei Newsflash24.",
-   "kategorie": "Nachrichten",
-   "ort": "Friesoythe",
-   "wichtigkeit": 2,
-   "quelle": "Newsflash24",
-   "zeit": "2026-12-22T10:49:00+00:00",
    "video_id": null,
    "bild": null
   }
