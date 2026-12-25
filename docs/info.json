@@ -1,9 +1,31 @@
 {
- "erstellt": "2026-12-25T11:16:38.532987+00:00",
+ "erstellt": "2026-12-25T19:09:38.567899+00:00",
  "ort": "Ostrhauderfehn",
  "umkreis_km": 25,
- "ueberblick": "Es gibt 25 neue Meldungen aus Ostrhauderfehn und Umgebung: 14 allgemeine Nachrichten, 7 von Polizei und Feuerwehr, 2 über Veranstaltungen und 2 zum Verkehr. Am meisten wird berichtet aus Leer, Friesoythe und Rhauderfehn. Mit den Pfeiltasten können Sie blättern.",
+ "ueberblick": "Es gibt 25 neue Meldungen aus Ostrhauderfehn und Umgebung: 15 allgemeine Nachrichten, 6 von Polizei und Feuerwehr, 2 über Veranstaltungen und 2 zum Verkehr. Am meisten wird berichtet aus Leer, Friesoythe und Rhauderfehn. Mit den Pfeiltasten können Sie blättern.",
  "beitraege": [
+  {
+   "titel": "Ihr Bestätigungscode steht auf dem Sperrbildschirm. Lesbar für jeden am Tisch. 🔒…",
+   "text": "Ausführlich steht es bei Mastodon (bjoerngroenewold).",
+   "kategorie": "Nachrichten",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "Mastodon (bjoerngroenewold)",
+   "zeit": "2026-12-25T16:10:23.061000+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Einfacher bauen: Das verändert der Bauturbo in Detern, Filsum und Nortmoor",
+   "text": "Ausführlich steht es bei GA online.",
+   "kategorie": "Nachrichten",
+   "ort": "Detern",
+   "wichtigkeit": 2,
+   "quelle": "GA online",
+   "zeit": "2026-12-25T12:05:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
   {
    "titel": "Die Taschenlampen-App will Ihre Kontakte. Wozu eigentlich? Berechtigungen prüfen,…",
    "text": "Ausführlich steht es bei Mastodon (bjoerngroenewold).",
@@ -17,11 +39,11 @@
   },
   {
    "titel": "Aktion in Ostrhauderfehn: Anbaden im Idasee für den guten Zweck",
-   "text": "Ausführlich steht es bei OZ online.",
+   "text": "Ausführlich steht es bei GA online.",
    "kategorie": "Nachrichten",
    "ort": "Ostrhauderfehn",
    "wichtigkeit": 2,
-   "quelle": "OZ online",
+   "quelle": "GA online",
    "zeit": "2026-12-25T09:57:00+00:00",
    "video_id": null,
    "bild": null
@@ -55,7 +77,7 @@
    "ort": "Rhauderfehn",
    "wichtigkeit": 2,
    "quelle": "OZ online",
-   "zeit": "2026-12-25T07:27:47+00:00",
+   "zeit": "2026-12-25T07:33:38+00:00",
    "video_id": null,
    "bild": null
   },
@@ -122,6 +144,17 @@
    "wichtigkeit": 2,
    "quelle": "Mastodon (bjoerngroenewold)",
    "zeit": "2026-12-25T05:10:17.707000+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Einige Einsätze für Feuerwehrleute aus Scharrel und Ramsloh",
+   "text": "Ausführlich steht es bei Nordwest-Zeitung.",
+   "kategorie": "Polizei & Feuerwehr",
+   "ort": "Ramsloh",
+   "wichtigkeit": 2,
+   "quelle": "Nordwest-Zeitung",
+   "zeit": "2026-12-24T19:44:56+00:00",
    "video_id": null,
    "bild": null
   },
@@ -243,39 +276,6 @@
    "wichtigkeit": 2,
    "quelle": "GA online",
    "zeit": "2026-12-24T08:02:22+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Polizeieinsatz in Leer: Mann soll in Schnellrestaurant eine Person gewürgt haben",
-   "text": "Ausführlich steht es bei OZ online.",
-   "kategorie": "Polizei & Feuerwehr",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "OZ online",
-   "zeit": "2026-12-24T07:48:34+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Polizeiinspektion Leer/Emden: Widerstand nach Körperverletzung in Leer",
-   "text": "Ausführlich steht es bei Newsflash24.",
-   "kategorie": "Polizei & Feuerwehr",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "Newsflash24",
-   "zeit": "2026-12-24T07:42:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Johannesstift Papenburg: Wie 100 Geschenktüten zeigen sollen, dass niemand vergessen wird",
-   "text": "Ausführlich steht es bei noz.de.",
-   "kategorie": "Nachrichten",
-   "ort": "Papenburg",
-   "wichtigkeit": 2,
-   "quelle": "noz.de",
-   "zeit": "2026-12-24T07:21:00+00:00",
    "video_id": null,
    "bild": null
   }
