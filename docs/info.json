@@ -1,9 +1,53 @@
 {
- "erstellt": "2026-12-26T10:46:05.456862+00:00",
+ "erstellt": "2026-12-26T17:54:08.530427+00:00",
  "ort": "Ostrhauderfehn",
  "umkreis_km": 25,
- "ueberblick": "Es gibt 25 neue Meldungen aus Ostrhauderfehn und Umgebung: 12 allgemeine Nachrichten, 8 von Polizei und Feuerwehr, 3 zum Verkehr und 2 über Veranstaltungen. Am meisten wird berichtet aus Leer, Friesoythe und Papenburg. Mit den Pfeiltasten können Sie blättern.",
+ "ueberblick": "Es gibt 24 neue Meldungen aus Ostrhauderfehn und Umgebung: 12 allgemeine Nachrichten, 8 von Polizei und Feuerwehr, 2 über Veranstaltungen und 2 zum Verkehr. Am meisten wird berichtet aus Leer, Papenburg und Rhauderfehn. Mit den Pfeiltasten können Sie blättern.",
  "beitraege": [
+  {
+   "titel": "Dieses Foto kann Sie eine Abmahnung kosten. Sie haben es nur gegoogelt. Eigene Fotos…",
+   "text": "Ausführlich steht es bei Mastodon (bjoerngroenewold).",
+   "kategorie": "Nachrichten",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "Mastodon (bjoerngroenewold)",
+   "zeit": "2026-12-26T16:11:51.254000+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Schule am Osterfehn: Hermine Waurich gewinnt Vorlesewettbewerb in Ostrhauderfehn",
+   "text": "Ausführlich steht es bei GA online.",
+   "kategorie": "Nachrichten",
+   "ort": "Ostrhauderfehn",
+   "wichtigkeit": 2,
+   "quelle": "GA online",
+   "zeit": "2026-12-26T13:55:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "News, Niedersachsen, Regional: Fünf Verletzte bei Verkehrsunfall am ersten Weihnachtsfeiertag in Papenburg - tixio",
+   "text": "Ausführlich steht es bei Nachrichten.",
+   "kategorie": "Polizei & Feuerwehr",
+   "ort": "Papenburg",
+   "wichtigkeit": 2,
+   "quelle": "Nachrichten",
+   "zeit": "2026-12-26T13:22:46+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Google sagt: geöffnet. Ihr Laden ist zu. 🚪 Öffnungszeiten im Unternehmensprofil prüfen,…",
+   "text": "Ausführlich steht es bei Mastodon (bjoerngroenewold).",
+   "kategorie": "Veranstaltungen",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "Mastodon (bjoerngroenewold)",
+   "zeit": "2026-12-26T13:10:46.495000+00:00",
+   "video_id": null,
+   "bild": null
+  },
   {
    "titel": "Polizei Emsland / Grafschaft Bentheim: Papenburg - Fünf Verletzte bei Verkehrsunfall am ersten Weih...",
    "text": "Ausführlich steht es bei nachrichten-heute.net.",
@@ -16,24 +60,35 @@
    "bild": null
   },
   {
-   "titel": "Fünf Verletzte bei Unfall am ersten Weihnachtsfeiertag in Papenburg",
-   "text": "Ausführlich steht es bei noz.de.",
-   "kategorie": "Polizei & Feuerwehr",
-   "ort": "Papenburg",
-   "wichtigkeit": 2,
-   "quelle": "noz.de",
-   "zeit": "2026-12-26T10:17:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
    "titel": "Papenburg: Fünf Verletzte bei Weihnachtsunfall – rund 100.000 Euro Schaden",
    "text": "Ausführlich steht es bei Blaulicht-Report.",
    "kategorie": "Polizei & Feuerwehr",
    "ort": "Papenburg",
    "wichtigkeit": 2,
    "quelle": "Blaulicht-Report",
-   "zeit": "2026-12-26T08:34:02+00:00",
+   "zeit": "2026-12-26T09:03:41+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "38-Jähriger aus Jemgum von der Polizei in Leer aus dem Verkehr gezogen",
+   "text": "Ausführlich steht es bei noz.de.",
+   "kategorie": "Polizei & Feuerwehr",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "noz.de",
+   "zeit": "2026-12-26T08:26:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Zusammenstoß: Fünf Verletzte bei Unfall in Papenburg",
+   "text": "Ausführlich steht es bei OZ online.",
+   "kategorie": "Polizei & Feuerwehr",
+   "ort": "Papenburg",
+   "wichtigkeit": 2,
+   "quelle": "OZ online",
+   "zeit": "2026-12-26T08:01:32+00:00",
    "video_id": null,
    "bild": null
   },
@@ -210,72 +265,6 @@
    "wichtigkeit": 2,
    "quelle": "OZ online",
    "zeit": "2026-12-24T19:58:24+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Neuer Radweg in Friesoythe freigegeben",
-   "text": "Ausführlich steht es bei OM Online.",
-   "kategorie": "Verkehr",
-   "ort": "Friesoythe",
-   "wichtigkeit": 2,
-   "quelle": "OM Online",
-   "zeit": "2026-12-24T15:00:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Warum junge Leute an Weihnachten nach Leer zurückkehren",
-   "text": "Ausführlich steht es bei OZ online.",
-   "kategorie": "Veranstaltungen",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "OZ online",
-   "zeit": "2026-12-24T14:30:12+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Ihr Router hat noch das Werkspasswort. Es klebt unter dem Gerät. Eigenes Admin-Passwort…",
-   "text": "Ausführlich steht es bei Mastodon (bjoerngroenewold).",
-   "kategorie": "Nachrichten",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "Mastodon (bjoerngroenewold)",
-   "zeit": "2026-12-24T13:11:24.925000+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Polizeieinsatz in Leer: Mann soll in Schnellrestaurant eine Person gewürgt haben",
-   "text": "Ausführlich steht es bei Ostfriesische Nachrichten.",
-   "kategorie": "Polizei & Feuerwehr",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "Ostfriesische Nachrichten",
-   "zeit": "2026-12-24T12:41:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "PK Friesoythe: Meldung für den Nordkreis",
-   "text": "Ausführlich steht es bei Newsflash24.",
-   "kategorie": "Nachrichten",
-   "ort": "Friesoythe",
-   "wichtigkeit": 2,
-   "quelle": "Newsflash24",
-   "zeit": "2026-12-24T12:30:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Pressemeldung für den Bereich PK Friesoythe, Nordkreis",
-   "text": "Keine relevanten Sachverhalte für den 24.12.2026 Rückfragen bitte an: Polizeiinspektion Cloppenburg/Vechta Pressestelle Telefon: 04471/1860-104 E-Mail: pressestelle@pi-clp.polizei.niedersachsen.de ...",
-   "kategorie": "Polizei & Feuerwehr",
-   "ort": "Friesoythe",
-   "wichtigkeit": 2,
-   "quelle": "Polizei Cloppenburg",
-   "zeit": "2026-12-24T11:54:48+00:00",
    "video_id": null,
    "bild": null
   }
