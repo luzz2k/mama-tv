@@ -1,8 +1,8 @@
 {
- "erstellt": "2026-12-26T17:54:08.530427+00:00",
+ "erstellt": "2026-12-26T22:34:52.433459+00:00",
  "ort": "Ostrhauderfehn",
  "umkreis_km": 25,
- "ueberblick": "Es gibt 24 neue Meldungen aus Ostrhauderfehn und Umgebung: 12 allgemeine Nachrichten, 8 von Polizei und Feuerwehr, 2 über Veranstaltungen und 2 zum Verkehr. Am meisten wird berichtet aus Leer, Papenburg und Rhauderfehn. Mit den Pfeiltasten können Sie blättern.",
+ "ueberblick": "Es gibt 23 neue Meldungen aus Ostrhauderfehn und Umgebung: 11 allgemeine Nachrichten, 8 von Polizei und Feuerwehr, 2 über Veranstaltungen und 2 zum Verkehr. Am meisten wird berichtet aus Leer, Papenburg und Rhauderfehn. Mit den Pfeiltasten können Sie blättern.",
  "beitraege": [
   {
    "titel": "Dieses Foto kann Sie eine Abmahnung kosten. Sie haben es nur gegoogelt. Eigene Fotos…",
@@ -254,17 +254,6 @@
    "wichtigkeit": 2,
    "quelle": "Mastodon (bjoerngroenewold)",
    "zeit": "2026-12-25T05:10:17.707000+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Mann soll in Leer Person gewürgt und Polizisten bespuckt haben",
-   "text": "Ausführlich steht es bei OZ online.",
-   "kategorie": "Nachrichten",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "OZ online",
-   "zeit": "2026-12-24T19:58:24+00:00",
    "video_id": null,
    "bild": null
   }
