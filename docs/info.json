@@ -1,9 +1,108 @@
 {
- "erstellt": "2026-12-26T22:34:52.433459+00:00",
+ "erstellt": "2026-12-27T10:52:59.525255+00:00",
  "ort": "Ostrhauderfehn",
  "umkreis_km": 25,
- "ueberblick": "Es gibt 23 neue Meldungen aus Ostrhauderfehn und Umgebung: 11 allgemeine Nachrichten, 8 von Polizei und Feuerwehr, 2 über Veranstaltungen und 2 zum Verkehr. Am meisten wird berichtet aus Leer, Papenburg und Rhauderfehn. Mit den Pfeiltasten können Sie blättern.",
+ "ueberblick": "Es gibt 21 neue Meldungen aus Ostrhauderfehn und Umgebung: 9 allgemeine Nachrichten, 9 von Polizei und Feuerwehr, 2 zum Verkehr und 1 über Veranstaltungen. Am meisten wird berichtet aus Leer, Papenburg und Barßel. Mit den Pfeiltasten können Sie blättern.",
  "beitraege": [
+  {
+   "titel": "12 Pflichtfelder. Ihr Kunde hat bei Feld 4 aufgegeben. Nur fragen, was Sie wirklich…",
+   "text": "Ausführlich steht es bei Mastodon (bjoerngroenewold).",
+   "kategorie": "Nachrichten",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "Mastodon (bjoerngroenewold)",
+   "zeit": "2026-12-27T10:10:40.735000+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Aktueller Verkehr im Emsland: Günstigster Sprit im Emsland und Blitzer in Papenburg",
+   "text": "Ausführlich steht es bei noz.de.",
+   "kategorie": "Verkehr",
+   "ort": "Papenburg",
+   "wichtigkeit": 2,
+   "quelle": "noz.de",
+   "zeit": "2026-12-27T09:31:38+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Schockanruf in Rhauderfehn: Falscher Arzt fordert 92.000 Euro",
+   "text": "Ausführlich steht es bei OZ online.",
+   "kategorie": "Nachrichten",
+   "ort": "Rhauderfehn",
+   "wichtigkeit": 2,
+   "quelle": "OZ online",
+   "zeit": "2026-12-27T09:03:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Barßel: Auto prallt gegen Straßenbaum – vier junge Menschen verletzt",
+   "text": "Ausführlich steht es bei Blaulicht-Report.",
+   "kategorie": "Polizei & Feuerwehr",
+   "ort": "Barßel",
+   "wichtigkeit": 2,
+   "quelle": "Blaulicht-Report",
+   "zeit": "2026-12-27T08:14:20+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Vier Verletzte bei Verkehrsunfall in Barßel",
+   "text": "Ausführlich steht es bei nachrichten-heute.net.",
+   "kategorie": "Polizei & Feuerwehr",
+   "ort": "Barßel",
+   "wichtigkeit": 2,
+   "quelle": "nachrichten-heute.net",
+   "zeit": "2026-12-27T07:36:05+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Baumkollision in Barßel: Vier Personen im Krankenhaus",
+   "text": "Ausführlich steht es bei Newsflash24.",
+   "kategorie": "Nachrichten",
+   "ort": "Barßel",
+   "wichtigkeit": 2,
+   "quelle": "Newsflash24",
+   "zeit": "2026-12-27T07:30:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Schiffsminiaturen: Maritimer Neustart in Rhauderfehn",
+   "text": "Ausführlich steht es bei OZ online.",
+   "kategorie": "Nachrichten",
+   "ort": "Rhauderfehn",
+   "wichtigkeit": 2,
+   "quelle": "OZ online",
+   "zeit": "2026-12-27T07:03:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Polizeibericht: Wiederholtes Führen eines Pkw unter Drogeneinfluss",
+   "text": "Außerdem: Sachbeschädigung an Pkw, Emden - Wiederholtes Führen eines Pkw unter Drogeneinfluss Am Samstagabend (2. Weihnachtstag) wurde gegen 22:20 Uhr ein 25-jähriger Pkw-Führer aus.",
+   "kategorie": "Polizei & Feuerwehr",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "Polizei Leer/Emden",
+   "zeit": "2026-12-27T06:58:09+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Meldungen aus dem Nordkreis",
+   "text": "26676 Barßel - Verkehrsunfall mit vier verletzten Personen in Barßel Am Sonntag, den 27.12.2026, gegen 00:38 Uhr, kam es auf der Dingenbergstraße in 26676 Barßel zu einem Verkehrsunfall mit mehreren verletzten ...",
+   "kategorie": "Polizei & Feuerwehr",
+   "ort": "Barßel",
+   "wichtigkeit": 2,
+   "quelle": "Polizei Cloppenburg",
+   "zeit": "2026-12-27T06:56:55+00:00",
+   "video_id": null,
+   "bild": null
+  },
   {
    "titel": "Dieses Foto kann Sie eine Abmahnung kosten. Sie haben es nur gegoogelt. Eigene Fotos…",
    "text": "Ausführlich steht es bei Mastodon (bjoerngroenewold).",
@@ -104,17 +203,6 @@
    "bild": null
   },
   {
-   "titel": "Polizeibericht: Versuchter Einbruch in Einfamilienhaus mit Zeugensuche",
-   "text": "Außerdem: Garagenbrand, Führen eines Pkw unter Beeinflussung durch Alkohol und Betäubungsmittel, Emden - Versuchter Einbruch in Einfamilienhaus --Zeugensuche-- In den frühen Stunden.",
-   "kategorie": "Polizei & Feuerwehr",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "Polizei Leer/Emden",
-   "zeit": "2026-12-26T06:46:51+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
    "titel": "In Ihrer Kundengruppe sieht jeder jede Nummer. Auch die Konkurrenz. Besser einen Kanal…",
    "text": "Ausführlich steht es bei Mastodon (bjoerngroenewold).",
    "kategorie": "Nachrichten",
@@ -144,116 +232,6 @@
    "wichtigkeit": 2,
    "quelle": "GA online",
    "zeit": "2026-12-25T12:05:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Die Taschenlampen-App will Ihre Kontakte. Wozu eigentlich? Berechtigungen prüfen,…",
-   "text": "Ausführlich steht es bei Mastodon (bjoerngroenewold).",
-   "kategorie": "Nachrichten",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "Mastodon (bjoerngroenewold)",
-   "zeit": "2026-12-25T10:10:19.442000+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Aktion in Ostrhauderfehn: Anbaden im Idasee für den guten Zweck",
-   "text": "Ausführlich steht es bei GA online.",
-   "kategorie": "Nachrichten",
-   "ort": "Ostrhauderfehn",
-   "wichtigkeit": 2,
-   "quelle": "GA online",
-   "zeit": "2026-12-25T09:57:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Ohne Führerschein und mit gefälschten Kennzeichen in Rhauderfehn gestoppt",
-   "text": "Ausführlich steht es bei noz.de.",
-   "kategorie": "Nachrichten",
-   "ort": "Rhauderfehn",
-   "wichtigkeit": 2,
-   "quelle": "noz.de",
-   "zeit": "2026-12-25T09:00:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Leer: Fahrer flieht vor Kontrolle in Rhauderfehn",
-   "text": "Ausführlich steht es bei Newsflash24.",
-   "kategorie": "Nachrichten",
-   "ort": "Rhauderfehn",
-   "wichtigkeit": 2,
-   "quelle": "Newsflash24",
-   "zeit": "2026-12-25T07:42:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Autofahrer flieht in Rhauderfehn vor Kontrolle",
-   "text": "Ausführlich steht es bei OZ online.",
-   "kategorie": "Nachrichten",
-   "ort": "Rhauderfehn",
-   "wichtigkeit": 2,
-   "quelle": "OZ online",
-   "zeit": "2026-12-25T07:33:38+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Friesoythe: Einbruch in Vereinsheim",
-   "text": "Ausführlich steht es bei Newsflash24.",
-   "kategorie": "Polizei & Feuerwehr",
-   "ort": "Friesoythe",
-   "wichtigkeit": 2,
-   "quelle": "Newsflash24",
-   "zeit": "2026-12-25T07:24:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Weihnachtsaktion: HGV Ihrhove sorgte für große Freude bei vielen Kindern",
-   "text": "Ausführlich steht es bei GA online.",
-   "kategorie": "Veranstaltungen",
-   "ort": "Ihrhove",
-   "wichtigkeit": 2,
-   "quelle": "GA online",
-   "zeit": "2026-12-25T07:05:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Kultur in Moormerland: So geht das Phönix in das neue Jahr",
-   "text": "Ausführlich steht es bei GA online.",
-   "kategorie": "Nachrichten",
-   "ort": "Moormerland",
-   "wichtigkeit": 2,
-   "quelle": "GA online",
-   "zeit": "2026-12-25T06:54:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Pressemeldungen aus dem Nordkreis Cloppenburg",
-   "text": "Friesoythe - Einbruch in Vereinsheim Zwischen Dienstag, 22. Dezember 2026, und Donnerstag, 24. Dezember 2026, kam es in der Straße Großer Kamp Ost bei einem dortigen Sportvereinsheim zu einem Einbruch. Bislang unbekannte ...",
-   "kategorie": "Polizei & Feuerwehr",
-   "ort": "Friesoythe",
-   "wichtigkeit": 2,
-   "quelle": "Polizei Cloppenburg",
-   "zeit": "2026-12-25T06:49:08+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "AirDrop steht auf „Für alle“. Im Zug kann Ihnen jeder etwas schicken. 📱 Auf „Nur…",
-   "text": "Ausführlich steht es bei Mastodon (bjoerngroenewold).",
-   "kategorie": "Verkehr",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "Mastodon (bjoerngroenewold)",
-   "zeit": "2026-12-25T05:10:17.707000+00:00",
    "video_id": null,
    "bild": null
   }
