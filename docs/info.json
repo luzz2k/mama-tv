@@ -1,9 +1,163 @@
 {
- "erstellt": "2026-12-29T11:54:24.585666+00:00",
+ "erstellt": "2026-12-29T20:35:08.387911+00:00",
  "ort": "Ostrhauderfehn",
  "umkreis_km": 25,
- "ueberblick": "Es gibt 25 neue Meldungen aus Ostrhauderfehn und Umgebung: 16 allgemeine Nachrichten, 5 über Veranstaltungen, 3 von Polizei und Feuerwehr und 1 aus Vereinen und Sport. Am meisten wird berichtet aus Leer, Ostrhauderfehn und Hesel. Mit den Pfeiltasten können Sie blättern.",
+ "ueberblick": "Es gibt 25 neue Meldungen aus Ostrhauderfehn und Umgebung: 11 allgemeine Nachrichten, 5 von Polizei und Feuerwehr, 4 über Veranstaltungen, 4 zum Verkehr und 1 aus Vereinen und Sport. Am meisten wird berichtet aus Leer, Friesoythe und Rhauderfehn. Mit den Pfeiltasten können Sie blättern.",
  "beitraege": [
+  {
+   "titel": "Norax GmbH: Online-Baumarkt aus Leer ist insolvent - das sind die Gründe",
+   "text": "Ausführlich steht es bei OZ online.",
+   "kategorie": "Nachrichten",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "OZ online",
+   "zeit": "2026-12-29T17:02:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Ihr Teamfoto hat sechs Finger. Ihre Kunden zählen nach. 🖐️ KI-Bilder in voller Größe…",
+   "text": "Ausführlich steht es bei Mastodon (bjoerngroenewold).",
+   "kategorie": "Nachrichten",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "Mastodon (bjoerngroenewold)",
+   "zeit": "2026-12-29T16:12:49.239000+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Rhauderfehn: Das sind die Gewinn-Nummern der Weihnachtsverlosung",
+   "text": "Ausführlich steht es bei GA online.",
+   "kategorie": "Veranstaltungen",
+   "ort": "Rhauderfehn",
+   "wichtigkeit": 2,
+   "quelle": "GA online",
+   "zeit": "2026-12-29T15:52:19+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Verkehr in Friesoythe: Einschränkungen auf Sedelsberger Straße und Soestenallee",
+   "text": "Ausführlich steht es bei GA online.",
+   "kategorie": "Verkehr",
+   "ort": "Friesoythe",
+   "wichtigkeit": 2,
+   "quelle": "GA online",
+   "zeit": "2026-12-29T15:07:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Polizei sucht Vermissten aus Friesoythe",
+   "text": "Ausführlich steht es bei OM Online.",
+   "kategorie": "Polizei & Feuerwehr",
+   "ort": "Friesoythe",
+   "wichtigkeit": 2,
+   "quelle": "OM Online",
+   "zeit": "2026-12-29T14:40:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Einzelmeldung der Polizeiinspektion Cloppenburg/Vechta",
+   "text": "Friesoythe - Mann aus Friesoythe vermisst / Öffentlichkeitsfahndung Seit Montag, den 28.12.2026, wird der 64-jährige Herr Thomas Wistuba aus Friesoythe vermisst. Herr Wistuba brach von seiner Wohnanschrift im Bereich ...",
+   "kategorie": "Polizei & Feuerwehr",
+   "ort": "Friesoythe",
+   "wichtigkeit": 2,
+   "quelle": "Polizei Cloppenburg",
+   "zeit": "2026-12-29T14:16:18+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Unfall auf A31 bei Moormerland zieht zweiten Unfall nach sich",
+   "text": "Ausführlich steht es bei OZ online.",
+   "kategorie": "Polizei & Feuerwehr",
+   "ort": "Moormerland",
+   "wichtigkeit": 2,
+   "quelle": "OZ online",
+   "zeit": "2026-12-29T13:32:42+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Autofahrer (18) kommt auf B70 in Westoverledingen von Straße ab",
+   "text": "Ausführlich steht es bei GA online.",
+   "kategorie": "Verkehr",
+   "ort": "Westoverledingen",
+   "wichtigkeit": 2,
+   "quelle": "GA online",
+   "zeit": "2026-12-29T13:21:31+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Westoverledingen: 18-Jähriger kommt mit Auto auf B70 von Straße ab",
+   "text": "Ausführlich steht es bei OZ online.",
+   "kategorie": "Verkehr",
+   "ort": "Westoverledingen",
+   "wichtigkeit": 2,
+   "quelle": "OZ online",
+   "zeit": "2026-12-29T13:13:48+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Ihr Chatbot hat 50 % Rabatt versprochen. Der Kunde hat einen Screenshot. Feste Regeln…",
+   "text": "Ausführlich steht es bei Mastodon (bjoerngroenewold).",
+   "kategorie": "Veranstaltungen",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "Mastodon (bjoerngroenewold)",
+   "zeit": "2026-12-29T13:11:34.931000+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Rhauderfehn: Böller-Panik - So helfen Sie Ihrem Tier durch die Silvesternacht",
+   "text": "Ausführlich steht es bei OZ online.",
+   "kategorie": "Nachrichten",
+   "ort": "Rhauderfehn",
+   "wichtigkeit": 2,
+   "quelle": "OZ online",
+   "zeit": "2026-12-29T12:57:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Polizeibericht: Unfälle auf der Autobahn",
+   "text": "Außerdem: Unbekannter verliert Diesel, PKW kommt von Fahrbahn ab, A 31/Bereich Moormerland - Unfälle auf der Autobahn, Am 28.12.2026 befuhr ein 58-jähriger PKW-Fahrer gegen 17:10.",
+   "kategorie": "Polizei & Feuerwehr",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "Polizei Leer/Emden",
+   "zeit": "2026-12-29T12:53:12+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Ostrhauderfehn: 43 imposante Bilder von der Feuerwerksvorführung bei Wreesmann",
+   "text": "Ausführlich steht es bei OZ online.",
+   "kategorie": "Nachrichten",
+   "ort": "Ostrhauderfehn",
+   "wichtigkeit": 2,
+   "quelle": "OZ online",
+   "zeit": "2026-12-29T12:06:10+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Idee für Nutzung: Was wird aus dem Pavillon am Bahnübergang in Leer?",
+   "text": "Ausführlich steht es bei GA online.",
+   "kategorie": "Verkehr",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "GA online",
+   "zeit": "2026-12-29T12:02:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
   {
    "titel": "Feuerwerksverkauf in Ostrhauderfehn",
    "text": "Ausführlich steht es bei GA online.",
@@ -71,13 +225,13 @@
    "bild": null
   },
   {
-   "titel": "Songwriter Enno Bunger begeistert Publikum im ausverkauften Theater an der Blinke in Leer",
-   "text": "Ausführlich steht es bei noz.de.",
-   "kategorie": "Veranstaltungen",
-   "ort": "Leer",
+   "titel": "Hansa Friesoythe III",
+   "text": "Ausführlich steht es bei Transfermarkt.",
+   "kategorie": "Nachrichten",
+   "ort": "Friesoythe",
    "wichtigkeit": 2,
-   "quelle": "noz.de",
-   "zeit": "2026-12-28T16:43:00+00:00",
+   "quelle": "Transfermarkt",
+   "zeit": "2026-12-29T02:21:47+00:00",
    "video_id": null,
    "bild": null
   },
@@ -104,39 +258,6 @@
    "bild": null
   },
   {
-   "titel": "Wymeer-Boen ist in Leer bei der Hallenkreismeisterschaft dabei",
-   "text": "Ausführlich steht es bei noz.de.",
-   "kategorie": "Nachrichten",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "noz.de",
-   "zeit": "2026-12-28T15:08:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Fährtensport in Westoverledingen: Jens Wallenstein aus Großwolde holt mit Wotan den Meistertitel",
-   "text": "Ausführlich steht es bei GA online.",
-   "kategorie": "Nachrichten",
-   "ort": "Westoverledingen",
-   "wichtigkeit": 2,
-   "quelle": "GA online",
-   "zeit": "2026-12-28T15:03:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Silvester: Feuerwerksvorführung in Ostrhauderfehn - Impressionen im Blog",
-   "text": "Ausführlich steht es bei OZ online.",
-   "kategorie": "Nachrichten",
-   "ort": "Ostrhauderfehn",
-   "wichtigkeit": 2,
-   "quelle": "OZ online",
-   "zeit": "2026-12-28T14:32:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
    "titel": "Silvester: Darum verkauft Edeka in Detern kein Feuerwerk mehr",
    "text": "Ausführlich steht es bei OZ online.",
    "kategorie": "Nachrichten",
@@ -148,134 +269,13 @@
    "bild": null
   },
   {
-   "titel": "Polizei-News Osnabrück/Emsland/Leer, 28.12.26: Weihnachtsüberraschung auf Autobahn: Polizei und DocStop beschenken Lkw-Fahrer",
-   "text": "Ausführlich steht es bei News.de.",
-   "kategorie": "Polizei & Feuerwehr",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "News.de",
-   "zeit": "2026-12-28T13:40:02+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Disco in Ostfriesland: Fetenscheune in Leer ist verkauft",
-   "text": "Ausführlich steht es bei OZ online.",
-   "kategorie": "Nachrichten",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "OZ online",
-   "zeit": "2026-12-28T12:31:37+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
    "titel": "Hesel: Zum Heiligabendlauf kamen zwei Weihnachtsfrauen hoch zu Ross",
-   "text": "Ausführlich steht es bei GA online.",
-   "kategorie": "Veranstaltungen",
-   "ort": "Hesel",
-   "wichtigkeit": 2,
-   "quelle": "GA online",
-   "zeit": "2026-12-28T11:46:01+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Kulturhaus in Rhauderfehn: Vier Veranstaltungen im Fehntjer Forum",
-   "text": "Ausführlich steht es bei GA online.",
-   "kategorie": "Veranstaltungen",
-   "ort": "Rhauderfehn",
-   "wichtigkeit": 2,
-   "quelle": "GA online",
-   "zeit": "2026-12-28T11:05:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Er arbeitet seit 2 Jahren nicht mehr hier. Auf Ihrer Website lächelt er noch. Teamseite…",
-   "text": "Ausführlich steht es bei Mastodon (bjoerngroenewold).",
-   "kategorie": "Nachrichten",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "Mastodon (bjoerngroenewold)",
-   "zeit": "2026-12-28T10:12:04.412000+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Bauschaum in Auspuff in Friesoythe gesprüht",
-   "text": "Ausführlich steht es bei GA online.",
-   "kategorie": "Nachrichten",
-   "ort": "Friesoythe",
-   "wichtigkeit": 2,
-   "quelle": "GA online",
-   "zeit": "2026-12-28T09:53:41+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Revival-Party: Friesenscheune in Burlage lässt die Brause-Bar wieder aufleben",
-   "text": "Ausführlich steht es bei GA online.",
-   "kategorie": "Nachrichten",
-   "ort": "Burlage",
-   "wichtigkeit": 2,
-   "quelle": "GA online",
-   "zeit": "2026-12-28T09:01:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Polizeibericht: Versuchter Einbruch",
-   "text": "Außerdem: Fensterscheibe eingeworfen, Emden - Versuchter Einbruch, Zwischen dem 26.12.2026 gegen 12 Uhr und dem 27.12.2026 gegen 21:30 versuchte eine bislang unbekannte Täterschaft sich.",
-   "kategorie": "Polizei & Feuerwehr",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "Polizei Leer/Emden",
-   "zeit": "2026-12-28T08:07:20+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Hesel: Sissy Khong wollte nie in einer Apotheke arbeiten - nun führt sie eine",
    "text": "Ausführlich steht es bei OZ online.",
-   "kategorie": "Nachrichten",
+   "kategorie": "Veranstaltungen",
    "ort": "Hesel",
    "wichtigkeit": 2,
    "quelle": "OZ online",
-   "zeit": "2026-12-28T08:06:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Ehrenamtliche für Fahrradwerkstatt im „Haus Arche“ in Papenburg gesucht",
-   "text": "Ausführlich steht es bei noz.de.",
-   "kategorie": "Nachrichten",
-   "ort": "Papenburg",
-   "wichtigkeit": 2,
-   "quelle": "noz.de",
-   "zeit": "2026-12-28T07:01:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Entwurf ausgewählt: So steht es um den Kita-Neubau in Strücklingen",
-   "text": "Ausführlich steht es bei OM Online.",
-   "kategorie": "Nachrichten",
-   "ort": "Strücklingen",
-   "wichtigkeit": 2,
-   "quelle": "OM Online",
-   "zeit": "2026-12-28T06:00:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "„Wir sind gleich für Sie da.“ Seit drei Tagen. ⏳ Antwortzeiten ehrlich anzeigen,…",
-   "text": "Ausführlich steht es bei Mastodon (bjoerngroenewold).",
-   "kategorie": "Veranstaltungen",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "Mastodon (bjoerngroenewold)",
-   "zeit": "2026-12-28T05:11:35.753000+00:00",
+   "zeit": "2026-12-28T11:46:01+00:00",
    "video_id": null,
    "bild": null
   }
