@@ -1,16 +1,137 @@
 {
- "erstellt": "2026-12-30T19:59:49.946251+00:00",
+ "erstellt": "2026-12-31T11:49:24.263758+00:00",
  "ort": "Ostrhauderfehn",
  "umkreis_km": 25,
- "ueberblick": "Es gibt 25 neue Meldungen aus Ostrhauderfehn und Umgebung: 17 allgemeine Nachrichten, 5 von Polizei und Feuerwehr, 2 über Veranstaltungen und 1 zum Verkehr. Am meisten wird berichtet aus Leer, Papenburg und Friesoythe. Mit den Pfeiltasten können Sie blättern.",
+ "ueberblick": "Es gibt 25 neue Meldungen aus Ostrhauderfehn und Umgebung: 17 allgemeine Nachrichten, 6 von Polizei und Feuerwehr und 2 über Veranstaltungen. Am meisten wird berichtet aus Leer, Papenburg und Idafehn. Mit den Pfeiltasten können Sie blättern.",
  "beitraege": [
   {
-   "titel": "Fußgängerzone Leer: Weihnachtsmarkt zog auch nach Fest Besucher an - Bilanz und Ausblick",
+   "titel": "Ein Makro berechnet Ihre Preise. Geschrieben 2009. Von wem? 🤔 Erst dokumentieren, dann…",
+   "text": "Ausführlich steht es bei Mastodon (bjoerngroenewold).",
+   "kategorie": "Nachrichten",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "Mastodon (bjoerngroenewold)",
+   "zeit": "2026-12-31T10:11:48.283000+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Pressemeldung für das PK Friesoythe, 31.12.2026",
+   "text": "Rückfragen bitte an: Polizeiinspektion Cloppenburg/Vechta Pressestelle Telefon: 04471/1860-104 E-Mail: pressestelle@pi-clp.polizei.niedersachsen.de https://www.pd-ol.polizei-nds.de/dienststellen/polizeiinspektion_clop ...",
+   "kategorie": "Polizei & Feuerwehr",
+   "ort": "Friesoythe",
+   "wichtigkeit": 2,
+   "quelle": "Polizei Cloppenburg",
+   "zeit": "2026-12-31T09:58:40+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Papenburg: Hochwertige Elektrotechnik bei Einbruch in Firma gestohlen",
+   "text": "Ausführlich steht es bei noz.de.",
+   "kategorie": "Polizei & Feuerwehr",
+   "ort": "Papenburg",
+   "wichtigkeit": 2,
+   "quelle": "noz.de",
+   "zeit": "2026-12-31T09:23:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Zigarettenautomat in Idafehn aufgesprengt",
+   "text": "Ausführlich steht es bei GA online.",
+   "kategorie": "Nachrichten",
+   "ort": "Idafehn",
+   "wichtigkeit": 2,
+   "quelle": "GA online",
+   "zeit": "2026-12-31T08:05:13+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Polizei-News Papenburg, 31.12.26: Einbruch in Außenlager einer Elektrofirma - Hoher Sachschaden",
+   "text": "Ausführlich steht es bei News.de.",
+   "kategorie": "Polizei & Feuerwehr",
+   "ort": "Papenburg",
+   "wichtigkeit": 2,
+   "quelle": "News.de",
+   "zeit": "2026-12-31T08:02:02+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Pressemeldung der Polizeiinspektion Leer/Emden für den 31.12.2026",
+   "text": "++Aufsprengen eines Zigarettenautomaten mit anschl. Diebstahl des Inhaltes++Führen eines Pkw unter Alkoholeinfluss und ohne Führerschein++ Ostrhauderfehn - Aufsprengen eines Zigarettenautomaten mit anschl. Diebstahl des Inhaltes ...",
+   "kategorie": "Polizei & Feuerwehr",
+   "ort": "Ostrhauderfehn",
+   "wichtigkeit": 2,
+   "quelle": "Polizei Leer/Emden",
+   "zeit": "2026-12-31T06:32:36+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Zwischen Dubai, Papenburg und Lingen: Die spektakulärsten Kriminalfälle 2026",
+   "text": "Ausführlich steht es bei noz.de.",
+   "kategorie": "Nachrichten",
+   "ort": "Papenburg",
+   "wichtigkeit": 2,
+   "quelle": "noz.de",
+   "zeit": "2026-12-31T05:12:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Am 29. Februar stand die Software still. Niemand hatte das Datum getestet. 📆 Sonderdaten…",
+   "text": "Ausführlich steht es bei Mastodon (bjoerngroenewold).",
+   "kategorie": "Nachrichten",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "Mastodon (bjoerngroenewold)",
+   "zeit": "2026-12-31T05:10:45.533000+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Speckendicken-Eten im Museumshof Leer",
+   "text": "Ausführlich steht es bei Regionalupdate.de.",
+   "kategorie": "Nachrichten",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "Regionalupdate.de",
+   "zeit": "2026-12-31T01:04:54+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Politik im Landkreis Leer: Anja Troff-Schaffarzyk ist für den nächsten Bundestagswahlkampf nominiert",
+   "text": "Ausführlich steht es bei Nordwest-Zeitung.",
+   "kategorie": "Nachrichten",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "Nordwest-Zeitung",
+   "zeit": "2026-12-30T22:43:45+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Hallenfußball in Leer: Verletzung überschattet Bundes souveränen Gruppensieg",
    "text": "Ausführlich steht es bei OZ online.",
-   "kategorie": "Veranstaltungen",
+   "kategorie": "Nachrichten",
    "ort": "Leer",
    "wichtigkeit": 2,
    "quelle": "OZ online",
+   "zeit": "2026-12-30T21:40:00+00:00",
+   "video_id": null,
+   "bild": null
+  },
+  {
+   "titel": "Fußgängerzone Leer: Weihnachtsmarkt zog auch nach Fest Besucher an - Bilanz und Ausblick",
+   "text": "Ausführlich steht es bei GA online.",
+   "kategorie": "Veranstaltungen",
+   "ort": "Leer",
+   "wichtigkeit": 2,
+   "quelle": "GA online",
    "zeit": "2026-12-30T16:25:00+00:00",
    "video_id": null,
    "bild": null
@@ -104,28 +225,6 @@
    "bild": null
   },
   {
-   "titel": "Polizei-News Polizeiinspektion Leer/ Emden, 30.12.26: Pressemitteilung der Polizeiinspektion Leer/Emden vom 30.12.2026",
-   "text": "Ausführlich steht es bei News.de.",
-   "kategorie": "Polizei & Feuerwehr",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "News.de",
-   "zeit": "2026-12-30T11:41:02+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Heringsessen in Idafehn",
-   "text": "Ausführlich steht es bei OZ online.",
-   "kategorie": "Nachrichten",
-   "ort": "Idafehn",
-   "wichtigkeit": 2,
-   "quelle": "OZ online",
-   "zeit": "2026-12-30T11:32:01+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
    "titel": "Pressemeldungen für den Nordkreis Cloppenburg",
    "text": "Saterland - Einbruch in Wohnhaus Im Zeitraum von Montag, den 21.12.2026 (16:30 Uhr) bis Dienstag, den 29.12.2026 (12:10 Uhr), öffneten unbekannte Täter gewaltsam die rückwärtige Eingangstür eines Einfamilienhauses im ...",
    "kategorie": "Polizei & Feuerwehr",
@@ -148,13 +247,13 @@
    "bild": null
   },
   {
-   "titel": "Diskothek „Fetenscheune“ in Leer hat einen neuen Besitzer",
-   "text": "Ausführlich steht es bei noz.de.",
+   "titel": "Heringsessen in Idafehn",
+   "text": "Ausführlich steht es bei GA online.",
    "kategorie": "Nachrichten",
-   "ort": "Leer",
+   "ort": "Idafehn",
    "wichtigkeit": 2,
-   "quelle": "noz.de",
-   "zeit": "2026-12-30T10:01:00+00:00",
+   "quelle": "GA online",
+   "zeit": "2026-12-30T09:44:28+00:00",
    "video_id": null,
    "bild": null
   },
@@ -170,17 +269,6 @@
    "bild": null
   },
   {
-   "titel": "Natur: Warum der Schlamm an der 2. Südwieke in Rhauderfehn liegen bleibt",
-   "text": "Ausführlich steht es bei OZ online.",
-   "kategorie": "Nachrichten",
-   "ort": "Rhauderfehn",
-   "wichtigkeit": 2,
-   "quelle": "OZ online",
-   "zeit": "2026-12-30T09:01:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
    "titel": "Fundtiere: Tote Katzen im Rathaus - Ärger in Uplengen geht weiter",
    "text": "Ausführlich steht es bei OZ online.",
    "kategorie": "Nachrichten",
@@ -188,94 +276,6 @@
    "wichtigkeit": 2,
    "quelle": "OZ online",
    "zeit": "2026-12-30T07:03:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Gründerin verlässt die Steuerkanzlei Assies-Pieper & Partner in Papenburg",
-   "text": "Ausführlich steht es bei noz.de.",
-   "kategorie": "Nachrichten",
-   "ort": "Papenburg",
-   "wichtigkeit": 2,
-   "quelle": "noz.de",
-   "zeit": "2026-12-30T06:23:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Leer stehende Villen in den Elbvororten – irre, dass sich hier nichts tut!",
-   "text": "Ausführlich steht es bei Hamburger Abendblatt.",
-   "kategorie": "Nachrichten",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "Hamburger Abendblatt",
-   "zeit": "2026-12-30T04:45:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Hallenmeisterschaft: Filsumer Traumtor - Favoriten sind in Leer weiter",
-   "text": "Ausführlich steht es bei OZ online.",
-   "kategorie": "Nachrichten",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "OZ online",
-   "zeit": "2026-12-29T21:05:30+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Norax GmbH: Online-Baumarkt aus Leer ist insolvent - das sind die Gründe",
-   "text": "Ausführlich steht es bei GA online.",
-   "kategorie": "Nachrichten",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "GA online",
-   "zeit": "2026-12-29T17:02:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Ihr Teamfoto hat sechs Finger. Ihre Kunden zählen nach. 🖐️ KI-Bilder in voller Größe…",
-   "text": "Ausführlich steht es bei Mastodon (bjoerngroenewold).",
-   "kategorie": "Nachrichten",
-   "ort": "Leer",
-   "wichtigkeit": 2,
-   "quelle": "Mastodon (bjoerngroenewold)",
-   "zeit": "2026-12-29T16:12:49.239000+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Verkehr in Friesoythe: Einschränkungen auf Sedelsberger Straße und Soestenallee",
-   "text": "Ausführlich steht es bei GA online.",
-   "kategorie": "Verkehr",
-   "ort": "Friesoythe",
-   "wichtigkeit": 2,
-   "quelle": "GA online",
-   "zeit": "2026-12-29T15:07:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Polizei sucht Vermissten aus Friesoythe",
-   "text": "Ausführlich steht es bei OM Online.",
-   "kategorie": "Polizei & Feuerwehr",
-   "ort": "Friesoythe",
-   "wichtigkeit": 2,
-   "quelle": "OM Online",
-   "zeit": "2026-12-29T14:40:00+00:00",
-   "video_id": null,
-   "bild": null
-  },
-  {
-   "titel": "Einzelmeldung der Polizeiinspektion Cloppenburg/Vechta",
-   "text": "Friesoythe - Mann aus Friesoythe vermisst / Öffentlichkeitsfahndung Seit Montag, den 28.12.2026, wird der 64-jährige Herr Thomas Wistuba aus Friesoythe vermisst. Herr Wistuba brach von seiner Wohnanschrift im Bereich ...",
-   "kategorie": "Polizei & Feuerwehr",
-   "ort": "Friesoythe",
-   "wichtigkeit": 2,
-   "quelle": "Polizei Cloppenburg",
-   "zeit": "2026-12-29T14:16:18+00:00",
    "video_id": null,
    "bild": null
   }
